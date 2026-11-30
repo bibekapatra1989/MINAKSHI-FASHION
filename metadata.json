@@ -1,0 +1,8 @@
+{
+  "name": "Anantara — Amazon Affiliate Indian Saree & Women's Fashion Store",
+  "description": "Curated Amazon India affiliate fashion boutique showcasing pure silk sarees, designer kurtis, anarkalis, lehengas, and contemporary women's fashion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,3706 @@
+[
+  {
+    "id": "sar-01-banarasi-silk",
+    "slug": "crimson-banarasi-katan-silk-saree",
+    "name": "Banarasi Silk Saree — Crimson & Antique Gold Zari Weave",
+    "department": "sarees",
+    "category": "Banarasi Silk Sarees",
+    "subCategory": "Wedding Sarees",
+    "collectionTags": [
+      "best-selling-sarees",
+      "wedding-fashion",
+      "recommended",
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Banarasi Silk Saree",
+    "priceTier": "premium",
+    "color": "Crimson Gold",
+    "colorHex": "#9E2A2B",
+    "fabric": "Banarasi Katan Silk",
+    "occasion": "Wedding & Bridal Trousseau",
+    "shortDescription": "Regal Banarasi silk saree featuring rich antique gold zari floral brocade and ornate border.",
+    "description": "Explore bestselling Banarasi Katan silk sarees on Amazon India. Styled for weddings, receptions, and traditional celebrations with a matching unstitched brocade blouse piece.",
+    "highlights": [
+      "Traditional Banarasi floral zari brocade weave",
+      "Full 5.5m saree drape with 0.8m blouse piece",
+      "Check live Amazon India deals and customer reviews"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-01-banarasi-silk.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Banarasi%20Silk%20Saree&tag=12345678910b4-21",
+    "verifiedPrice": 1799,
+    "verifiedOriginalPrice": 3999,
+    "verifiedDiscountText": "55% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 125,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-02-kanjivaram-silk",
+    "slug": "marigold-kanjivaram-silk-temple-saree",
+    "name": "Kanjivaram Silk Saree — Marigold & Temple Zari Border",
+    "department": "sarees",
+    "category": "Kanjivaram Silk Sarees",
+    "subCategory": "South Indian Sarees",
+    "collectionTags": [
+      "best-selling-sarees",
+      "wedding-fashion",
+      "recommended",
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Kanjivaram Silk Saree Women",
+    "priceTier": "premium",
+    "color": "Marigold Gold",
+    "colorHex": "#DFA119",
+    "fabric": "Kanjivaram Silk",
+    "occasion": "Muhurtham, Haldi & Festive",
+    "shortDescription": "Luminous marigold Kanjivaram silk drape accented with classic temple border zari.",
+    "description": "Discover South Indian Kanjivaram silk sarees curated on Amazon India with korvai temple borders and rich woven pallu craftsmanship.",
+    "highlights": [
+      "Signature temple gopuram zari border detailing",
+      "Lustrous celebratory silk sheen",
+      "Includes matching zari blouse fabric"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-02-kanjivaram-silk.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Kanjivaram%20Silk%20Saree%20Women&tag=12345678910b4-21",
+    "verifiedPrice": 3299,
+    "verifiedOriginalPrice": 3799,
+    "verifiedDiscountText": "13% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 151,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-03-paithani",
+    "slug": "emerald-magenta-paithani-saree",
+    "name": "Paithani Saree — Emerald Green Peacock Zari Pallu",
+    "department": "sarees",
+    "category": "Paithani Sarees",
+    "subCategory": "Traditional Sarees",
+    "collectionTags": [
+      "best-selling-sarees",
+      "trending-sarees",
+      "wedding-fashion",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Paithani Silk Saree Women",
+    "priceTier": "premium",
+    "color": "Emerald Green",
+    "colorHex": "#195E45",
+    "fabric": "Paithani Silk",
+    "occasion": "Wedding, Puja & Heritage Gatherings",
+    "shortDescription": "Traditional emerald green Paithani weave crowned with vibrant peacock zari pallu.",
+    "description": "Shop Yeola-inspired Paithani silk sarees on Amazon India showcasing muniya borders and ornate peacock tapestry pallus.",
+    "highlights": [
+      "Peacock & floral tapestry-inspired pallu",
+      "Rich contrast zari border finish",
+      "Ideal for weddings and festive pujas"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-03-paithani.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Paithani%20Silk%20Saree%20Women&tag=12345678910b4-21",
+    "verifiedPrice": 2199,
+    "verifiedOriginalPrice": 4499,
+    "verifiedDiscountText": "51% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 290,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-04-organza",
+    "slug": "rose-pink-floral-organza-saree",
+    "name": "Organza Saree — Floral Embroidered Scalloped Edition",
+    "department": "sarees",
+    "category": "Organza Sarees",
+    "subCategory": "Designer Silk Sarees",
+    "collectionTags": [
+      "best-selling-sarees",
+      "trending-sarees",
+      "new-arrivals",
+      "party-wear"
+    ],
+    "amazonSearchQuery": "Floral Organza Saree Women Party Wear",
+    "priceTier": "mid",
+    "color": "Soft Blush",
+    "colorHex": "#E07A8C",
+    "fabric": "Sheer Silk Organza",
+    "occasion": "Day Wedding, Engagement & Brunch",
+    "shortDescription": "Featherlight sheer organza saree finished with delicate pearl and floral embroidery.",
+    "description": "Airy, graceful sheer organza sarees curated on Amazon India—crafted for daytime weddings, sangeet mornings, and chic receptions.",
+    "highlights": [
+      "Breathable featherlight organza fall",
+      "Scalloped embroidered border & pearl motifs",
+      "Pairs gracefully with satin or raw silk blouses"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-04-organza.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Floral%20Organza%20Saree%20Women%20Party%20Wear&tag=12345678910b4-21",
+    "verifiedPrice": 899,
+    "verifiedOriginalPrice": 1999,
+    "verifiedDiscountText": "55% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 277,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-05-georgette",
+    "slug": "midnight-sequined-georgette-saree",
+    "name": "Georgette Saree — Zari & Sequin Evening Party Drape",
+    "department": "sarees",
+    "category": "Georgette Sarees",
+    "subCategory": "Party Wear Sarees",
+    "collectionTags": [
+      "best-selling-sarees",
+      "trending-sarees",
+      "party-wear",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Georgette Party Wear Saree Women Sequin",
+    "priceTier": "mid",
+    "color": "Deep Royal",
+    "colorHex": "#0A3263",
+    "fabric": "Viscose Georgette",
+    "occasion": "Cocktail Night & Evening Reception",
+    "shortDescription": "Fluid georgette saree highlighted with shimmering metallic border for effortless evening wear.",
+    "description": "Explore bestselling party-ready georgette sarees on Amazon India designed for smooth pleating and twilight glamour.",
+    "highlights": [
+      "Wrinkle-resistant fluid georgette drape",
+      "Tonal sequin & zari evening border",
+      "Check live prices & blouse details on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-05-georgette.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Georgette%20Party%20Wear%20Saree%20Women%20Sequin&tag=12345678910b4-21",
+    "verifiedPrice": 1249,
+    "verifiedOriginalPrice": 1899,
+    "verifiedDiscountText": "34% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 303,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-06-cotton",
+    "slug": "navy-ivory-handloom-cotton-saree",
+    "name": "Cotton Saree — Indigo & Ivory Jamdani Handloom Edition",
+    "department": "sarees",
+    "category": "Cotton Sarees",
+    "subCategory": "Daily Wear Sarees",
+    "collectionTags": [
+      "best-selling-sarees",
+      "best-deals",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Pure Cotton Jamdani Saree Women",
+    "priceTier": "budget",
+    "color": "Indigo Navy",
+    "colorHex": "#0A3263",
+    "fabric": "Pure Mulmul Cotton",
+    "occasion": "Office Wear & Daytime Festive",
+    "shortDescription": "Cool breathable pure cotton saree woven with crisp indigo and gold temple borders.",
+    "description": "Shop breathable pure cotton and tant handloom sarees on Amazon India tailored for warm weather and refined workwear.",
+    "highlights": [
+      "100% breathable natural cotton weave",
+      "Crisp woven jamdani geometric border",
+      "Smart budget-friendly everyday pick"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-06-cotton.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Pure%20Cotton%20Jamdani%20Saree%20Women&tag=12345678910b4-21",
+    "verifiedPrice": 499,
+    "verifiedOriginalPrice": 999,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 264,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-07-chiffon",
+    "slug": "amber-cobalt-bordered-chiffon-saree",
+    "name": "Chiffon Saree — Cobalt Blue & Gold Lace Border Edition",
+    "department": "sarees",
+    "category": "Chiffon Sarees",
+    "subCategory": "Lightweight Sarees",
+    "collectionTags": [
+      "trending-sarees",
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Chiffon Saree Women Gold Border Amazon",
+    "priceTier": "budget",
+    "color": "Cobalt Blue",
+    "colorHex": "#1D4ED8",
+    "fabric": "Pure Chiffon",
+    "occasion": "Day Parties & Family Gatherings",
+    "shortDescription": "Feather-soft cobalt chiffon saree finished with slim antique gold piping.",
+    "description": "Curated lightweight chiffon sarees on Amazon India offering effortless drape and graceful travel-ready style.",
+    "highlights": [
+      "Ultra-lightweight airy chiffon fall",
+      "Slim metallic zari edge trim",
+      "Easy care & quick pleat styling"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-07-chiffon.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Chiffon%20Saree%20Women%20Gold%20Border%20Amazon&tag=12345678910b4-21",
+    "verifiedPrice": 549,
+    "verifiedOriginalPrice": 1099,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 277,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-08-party-wear",
+    "slug": "sapphire-shimmer-party-wear-saree",
+    "name": "Party Wear Saree — Sapphire Blue Metallic Shimmer Edit",
+    "department": "sarees",
+    "category": "Party Wear Sarees",
+    "subCategory": "Designer Party Sarees",
+    "collectionTags": [
+      "trending-sarees",
+      "party-wear",
+      "new-arrivals",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Party Wear Saree Women Shimmer Amazon",
+    "priceTier": "mid",
+    "color": "Sapphire Navy",
+    "colorHex": "#0A3263",
+    "fabric": "Silk Georgette Blend",
+    "occasion": "Sangeet, Cocktail & Reception",
+    "shortDescription": "Luminous sapphire-navy cocktail saree featuring metallic sheen and sequined pallu.",
+    "description": "Curated party-wear sarees on Amazon India built for evening celebrations, cocktail nights, and sangeet functions.",
+    "highlights": [
+      "Metallic twilight shimmer weave",
+      "Includes matching designer blouse fabric",
+      "Check live discounts on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-08-party-wear.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Party%20Wear%20Saree%20Women%20Shimmer%20Amazon&tag=12345678910b4-21",
+    "verifiedPrice": 1199,
+    "verifiedOriginalPrice": 1799,
+    "verifiedDiscountText": "33% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 316,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-09-wedding",
+    "slug": "crimson-zari-bridal-wedding-saree",
+    "name": "Wedding Saree — Royal Scarlet Zardozi-Border Bridal Drape",
+    "department": "sarees",
+    "category": "Wedding Sarees",
+    "subCategory": "Premium Bridal Sarees",
+    "collectionTags": [
+      "best-selling-sarees",
+      "wedding-fashion",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Wedding Saree Women Bridal Silk Zari",
+    "priceTier": "premium",
+    "color": "Royal Scarlet",
+    "colorHex": "#B91C1C",
+    "fabric": "Art & Raw Silk",
+    "occasion": "Bridal & Grand Wedding Ceremony",
+    "shortDescription": "Ornate wedding saree adorned with gold embroidery and heavy pallu border.",
+    "description": "Explore bridal-inspired wedding sarees on Amazon India crafted for brides, bridesmaids, and grand ceremonies.",
+    "highlights": [
+      "Grand embroidered wedding pallu detailing",
+      "Rich satin-silk sheen for evening lighting",
+      "View verified seller options on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-09-wedding.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Wedding%20Saree%20Women%20Bridal%20Silk%20Zari&tag=12345678910b4-21",
+    "verifiedPrice": 2199,
+    "verifiedOriginalPrice": 4499,
+    "verifiedDiscountText": "51% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 277,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-10-designer-silk",
+    "slug": "teal-navy-designer-silk-saree",
+    "name": "Designer Silk Saree — Royal Teal Jacquard Gold Zari",
+    "department": "sarees",
+    "category": "Designer Silk Sarees",
+    "subCategory": "Soft Silk Sarees",
+    "collectionTags": [
+      "best-selling-sarees",
+      "trending-sarees",
+      "new-arrivals",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Designer Silk Saree Women Amazon",
+    "priceTier": "mid",
+    "color": "Royal Teal",
+    "colorHex": "#0F766E",
+    "fabric": "Designer Jacquard Silk",
+    "occasion": "Reception, Engagement & Festive",
+    "shortDescription": "Modern royal-teal jacquard silk saree with champagne gold geometric zari accents.",
+    "description": "Handpicked contemporary designer silk sarees on Amazon India featuring jewel-toned palettes and geometric zari borders.",
+    "highlights": [
+      "Rich jewel-toned jacquard pattern",
+      "Fine antique gold zari border",
+      "Statement drape for evening festivities"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-10-designer-silk.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Designer%20Silk%20Saree%20Women%20Amazon&tag=12345678910b4-21",
+    "verifiedPrice": 1199,
+    "verifiedOriginalPrice": 1799,
+    "verifiedDiscountText": "33% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 125,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-11-printed",
+    "slug": "saffron-ivory-printed-crepe-saree",
+    "name": "Printed Saree — Warm Saffron Geometric Crepe Drape",
+    "department": "sarees",
+    "category": "Printed Sarees",
+    "subCategory": "Daily Wear Sarees",
+    "collectionTags": [
+      "best-deals",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Printed Crepe Saree Women Daily Wear",
+    "priceTier": "budget",
+    "color": "Warm Saffron",
+    "colorHex": "#F58200",
+    "fabric": "Silk Crepe",
+    "occasion": "Workwear & Everyday Elegance",
+    "shortDescription": "Graceful saffron-toned printed crepe saree with crisp navy contrast edging.",
+    "description": "Browse everyday printed crepe and satin sarees on Amazon India crafted for effortless comfort and workwear polish.",
+    "highlights": [
+      "Smooth wrinkle-free crepe fall",
+      "Warm geometric motif with contrast edge",
+      "Budget-friendly Amazon India pick"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-11-printed.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Printed%20Crepe%20Saree%20Women%20Daily%20Wear&tag=12345678910b4-21",
+    "verifiedPrice": 399,
+    "verifiedOriginalPrice": 899,
+    "verifiedDiscountText": "56% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 277,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-12-floral",
+    "slug": "sky-ivory-floral-saree",
+    "name": "Floral Saree — Powder Blue Handpainted Botanical Edition",
+    "department": "sarees",
+    "category": "Floral Sarees",
+    "subCategory": "Organza Sarees",
+    "collectionTags": [
+      "trending-sarees",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Floral Printed Georgette Saree Women",
+    "priceTier": "budget",
+    "color": "Sky Ivory",
+    "colorHex": "#2563EB",
+    "fabric": "Georgette Organza",
+    "occasion": "Garden Party & Daytime Celebrations",
+    "shortDescription": "Breezy powder-blue saree blooming with botanical floral print and dainty border.",
+    "description": "Discover romantic floral printed sarees on Amazon India suited for daytime ceremonies, brunches, and festive gifting.",
+    "highlights": [
+      "Airy botanical floral motif all over",
+      "Delicate shimmer piping on border",
+      "Pairs cleanly with pearl jewellery"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-12-floral.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Floral%20Printed%20Georgette%20Saree%20Women&tag=12345678910b4-21",
+    "verifiedPrice": 649,
+    "verifiedOriginalPrice": 699,
+    "verifiedDiscountText": "7% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 264,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-13-embroidered",
+    "slug": "navy-zari-embroidered-saree",
+    "name": "Embroidered Saree — Midnight Navy Resham & Zari Work",
+    "department": "sarees",
+    "category": "Embroidered Sarees",
+    "subCategory": "Party Wear Sarees",
+    "collectionTags": [
+      "party-wear",
+      "wedding-fashion"
+    ],
+    "amazonSearchQuery": "Embroidered Silk Georgette Saree Women Party",
+    "priceTier": "premium",
+    "color": "Midnight Navy",
+    "colorHex": "#061A35",
+    "fabric": "Silk Georgette",
+    "occasion": "Sangeet, Reception & Engagement",
+    "shortDescription": "Intricate resham and gold zari embroidered saree in classic midnight navy.",
+    "description": "Shop richly embroidered silk and georgette sarees on Amazon India curated for wedding guests and evening receptions.",
+    "highlights": [
+      "Detailed floral resham & zari border work",
+      "Includes matching embroidered blouse fabric",
+      "Refined midnight evening elegance"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-13-embroidered.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Embroidered%20Silk%20Georgette%20Saree%20Women%20Party&tag=12345678910b4-21",
+    "verifiedPrice": 3299,
+    "verifiedOriginalPrice": 3799,
+    "verifiedDiscountText": "13% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 99,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-14-handloom",
+    "slug": "antique-terracotta-handloom-saree",
+    "name": "Handloom Saree — Terracotta Copper Heritage Weave",
+    "department": "sarees",
+    "category": "Handloom Sarees",
+    "subCategory": "Traditional Sarees",
+    "collectionTags": [
+      "best-selling-sarees",
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Handloom Cotton Silk Saree Women India",
+    "priceTier": "budget",
+    "color": "Copper Rust",
+    "colorHex": "#B45309",
+    "fabric": "Handloom Cotton Silk",
+    "occasion": "Cultural Events, Puja & Office",
+    "shortDescription": "Artisanal copper-rust handloom weave finished with classic temple borders.",
+    "description": "Curated traditional handloom cotton-silk sarees on Amazon India celebrating timeless Indian weaving traditions.",
+    "highlights": [
+      "Breathable cotton-silk blended comfort",
+      "Classic woven pallu tassels",
+      "Versatile day-to-evening styling"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-14-handloom.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Handloom%20Cotton%20Silk%20Saree%20Women%20India&tag=12345678910b4-21",
+    "verifiedPrice": 499,
+    "verifiedOriginalPrice": 999,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 290,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-15-soft-silk",
+    "slug": "peacock-cobalt-soft-silk-saree",
+    "name": "Soft Silk Saree — Peacock Navy & Gold Zari Buttis",
+    "department": "sarees",
+    "category": "Soft Silk Sarees",
+    "subCategory": "Festive Sarees",
+    "collectionTags": [
+      "best-selling-sarees",
+      "new-arrivals",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Soft Silk Saree Women Festive Gold Zari",
+    "priceTier": "mid",
+    "color": "Peacock Navy",
+    "colorHex": "#0A3263",
+    "fabric": "Kanchipuram Soft Silk",
+    "occasion": "Festivals, Anniversaries & Family Functions",
+    "shortDescription": "Supple, lightweight soft silk saree woven with luminous antique gold buttis.",
+    "description": "Explore ultra-comfortable soft silk sarees on Amazon India offering regal luster without heavy stiff pleats.",
+    "highlights": [
+      "Feather-soft drape for all-day comfort",
+      "All-over woven gold zari buttis",
+      "Includes matching jacquard blouse piece"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-15-soft-silk.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Soft%20Silk%20Saree%20Women%20Festive%20Gold%20Zari&tag=12345678910b4-21",
+    "verifiedPrice": 899,
+    "verifiedOriginalPrice": 1999,
+    "verifiedDiscountText": "55% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 303,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-16-linen",
+    "slug": "ice-blue-silver-linen-saree",
+    "name": "Linen Saree — Slate Blue Pure Flax Silver Zari Edition",
+    "department": "sarees",
+    "category": "Linen Sarees",
+    "subCategory": "Lightweight Sarees",
+    "collectionTags": [
+      "new-arrivals",
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Pure Linen Zari Border Saree Women",
+    "priceTier": "budget",
+    "color": "Slate Blue",
+    "colorHex": "#334155",
+    "fabric": "Pure Flax Linen",
+    "occasion": "Summer Workwear & Daytime Gatherings",
+    "shortDescription": "Crisp, cool slate-blue pure linen saree framed with delicate silver zari selvedge.",
+    "description": "Shop breezy pure linen sarees on Amazon India crafted for crisp minimalist sophistication and warm-weather comfort.",
+    "highlights": [
+      "Natural breathable linen texture",
+      "Subtle metallic zari border",
+      "Effortless modern ethnic styling"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-16-linen.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Pure%20Linen%20Zari%20Border%20Saree%20Women&tag=12345678910b4-21",
+    "verifiedPrice": 699,
+    "verifiedOriginalPrice": 1299,
+    "verifiedDiscountText": "46% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 251,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-17-bandhani",
+    "slug": "peacock-teal-bandhani-silk-saree",
+    "name": "Bandhani Saree — Peacock Teal & Gold Zari Border",
+    "department": "sarees",
+    "category": "Bandhani Sarees",
+    "subCategory": "Festive Sarees",
+    "collectionTags": [
+      "best-selling-sarees",
+      "trending-sarees",
+      "wedding-fashion"
+    ],
+    "amazonSearchQuery": "Bandhani Silk Saree Women Teal Gold",
+    "priceTier": "mid",
+    "color": "Peacock Teal",
+    "colorHex": "#1D5B62",
+    "fabric": "Gajji & Art Silk",
+    "occasion": "Navratri, Mehndi & Puja Celebrations",
+    "shortDescription": "Vibrant peacock-teal Bandhani tie-dye silk saree enriched with traditional gold zari.",
+    "description": "Discover Rajasthani and Gujarati Bandhani silk sarees on Amazon India designed for colorful festive celebrations.",
+    "highlights": [
+      "Authentic Bandhej dot-cluster pattern",
+      "Rich mustard-gold zari border contrast",
+      "Celebrated staple for mehndi and pujas"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-17-bandhani.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Bandhani%20Silk%20Saree%20Women%20Teal%20Gold&tag=12345678910b4-21",
+    "verifiedPrice": 1249,
+    "verifiedOriginalPrice": 1899,
+    "verifiedDiscountText": "34% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 290,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-18-chanderi",
+    "slug": "champagne-emerald-chanderi-silk-saree",
+    "name": "Chanderi Saree — Seafoam Green & Gold Coin Butti",
+    "department": "sarees",
+    "category": "Chanderi Sarees",
+    "subCategory": "Traditional Sarees",
+    "collectionTags": [
+      "recommended",
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Chanderi Silk Cotton Saree Women Festive",
+    "priceTier": "mid",
+    "color": "Seafoam Green",
+    "colorHex": "#0D9488",
+    "fabric": "Chanderi Silk Cotton",
+    "occasion": "Daytime Pujas & Cultural Events",
+    "shortDescription": "Gossamer Chanderi silk-cotton saree adorned with ashrafi coin buttis and zari border.",
+    "description": "Browse heritage Chanderi silk-cotton sarees on Amazon India known for sheer elegance and featherweight fall.",
+    "highlights": [
+      "Translucent heritage Chanderi texture",
+      "Woven gold coin buttis",
+      "Comfortable airy drape from morning to night"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-18-chanderi.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Chanderi%20Silk%20Cotton%20Saree%20Women%20Festive&tag=12345678910b4-21",
+    "verifiedPrice": 1249,
+    "verifiedOriginalPrice": 1899,
+    "verifiedDiscountText": "34% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 290,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-19-maheshwari",
+    "slug": "navy-gold-maheshwari-silk-saree",
+    "name": "Maheshwari Saree — Deep Navy Reversible Zari Border",
+    "department": "sarees",
+    "category": "Maheshwari Sarees",
+    "subCategory": "Traditional Sarees",
+    "collectionTags": [
+      "best-deals",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Maheshwari Silk Cotton Saree Women",
+    "priceTier": "budget",
+    "color": "Deep Navy",
+    "colorHex": "#061A35",
+    "fabric": "Maheshwari Silk Cotton",
+    "occasion": "Office Festive & Traditional Gatherings",
+    "shortDescription": "Classic Maheshwari silk-cotton weave featuring Narmada wave-inspired zari borders.",
+    "description": "Explore iconic Maheshwari handloom-style sarees on Amazon India featuring crisp borders and signature five-stripe pallus.",
+    "highlights": [
+      "Iconic Maheshwari bugdi & laher border",
+      "Crisp, polished cotton-silk finish",
+      "Easy pleating for formal & festive wear"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-19-maheshwari.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Maheshwari%20Silk%20Cotton%20Saree%20Women&tag=12345678910b4-21",
+    "verifiedPrice": 699,
+    "verifiedOriginalPrice": 1299,
+    "verifiedDiscountText": "46% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 316,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-20-patola",
+    "slug": "amber-navy-patola-silk-saree",
+    "name": "Patola Saree — Tangerine & Navy Geometric Silk Edition",
+    "department": "sarees",
+    "category": "Patola Sarees",
+    "subCategory": "Wedding Sarees",
+    "collectionTags": [
+      "wedding-fashion",
+      "trending-sarees"
+    ],
+    "amazonSearchQuery": "Patola Silk Saree Women Gold Zari",
+    "priceTier": "premium",
+    "color": "Tangerine Navy",
+    "colorHex": "#D97706",
+    "fabric": "Patola Silk",
+    "occasion": "Weddings, Garba & Traditional Ceremonies",
+    "shortDescription": "Richly patterned ikat-inspired Patola silk saree framed in antique gold zari.",
+    "description": "Curated Patan Patola-inspired silk sarees on Amazon India showcasing vivid geometric motifs and celebratory borders.",
+    "highlights": [
+      "Traditional ikat-style Patola motifs",
+      "Lustrous celebratory silk finish",
+      "Rich woven zari pallu with tassels"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-20-patola.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Patola%20Silk%20Saree%20Women%20Gold%20Zari&tag=12345678910b4-21",
+    "verifiedPrice": 2999,
+    "verifiedOriginalPrice": 3499,
+    "verifiedDiscountText": "14% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 264,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-21-net",
+    "slug": "champagne-embroidered-net-saree",
+    "name": "Net Saree — Champagne & Pearl Scalloped Designer Net",
+    "department": "sarees",
+    "category": "Net Sarees",
+    "subCategory": "Party Wear Sarees",
+    "collectionTags": [
+      "party-wear",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Designer Embroidered Net Saree Party Wear",
+    "priceTier": "mid",
+    "color": "Champagne Gold",
+    "colorHex": "#D97706",
+    "fabric": "Soft Butterfly Net",
+    "occasion": "Cocktail Party, Engagement & Reception",
+    "shortDescription": "Glamorous butterfly net saree embroidered with shimmering champagne sequins.",
+    "description": "Discover party-ready embroidered net sarees on Amazon India crafted for dazzling evening appearances.",
+    "highlights": [
+      "Soft sheer net drape with sequin floral work",
+      "Scalloped evening border",
+      "Includes matching embroidered blouse piece"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-21-net.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Designer%20Embroidered%20Net%20Saree%20Party%20Wear&tag=12345678910b4-21",
+    "verifiedPrice": 899,
+    "verifiedOriginalPrice": 1999,
+    "verifiedDiscountText": "55% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 225,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-22-tissue",
+    "slug": "champagne-gold-tissue-silk-saree",
+    "name": "Tissue Saree — Liquid Amber Gold Metallic Tissue Silk",
+    "department": "sarees",
+    "category": "Tissue Sarees",
+    "subCategory": "Wedding Silk Sarees",
+    "collectionTags": [
+      "trending-sarees",
+      "new-arrivals",
+      "wedding-fashion"
+    ],
+    "amazonSearchQuery": "Gold Tissue Silk Saree Women Reception",
+    "priceTier": "premium",
+    "color": "Amber Gold",
+    "colorHex": "#F59E0B",
+    "fabric": "Tissue Organza Silk",
+    "occasion": "Reception, Diwali & Bridal Trousseau",
+    "shortDescription": "Radiant liquid-gold tissue silk saree offering sculpted editorial sheen.",
+    "description": "Shop trending metallic tissue silk sarees on Amazon India—a favorite for modern brides and evening receptions.",
+    "highlights": [
+      "Luminous champagne gold metallic sheen",
+      "Crisp sculpted pleats & modern glamour",
+      "Pairs dramatically with navy or emerald blouses"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-22-tissue.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Gold%20Tissue%20Silk%20Saree%20Women%20Reception&tag=12345678910b4-21",
+    "verifiedPrice": 2199,
+    "verifiedOriginalPrice": 4499,
+    "verifiedDiscountText": "51% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 264,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-23-ruffle",
+    "slug": "midnight-blue-pre-draped-ruffle-saree",
+    "name": "Ruffle Saree — Royal Navy Cascading Pre-Draped Saree",
+    "department": "sarees",
+    "category": "Ruffle Sarees",
+    "subCategory": "Designer Party Sarees",
+    "collectionTags": [
+      "party-wear",
+      "new-arrivals",
+      "trending-sarees"
+    ],
+    "amazonSearchQuery": "Ruffle Saree Party Wear Women Georgette",
+    "priceTier": "mid",
+    "color": "Royal Navy",
+    "colorHex": "#0A3263",
+    "fabric": "Stretch Georgette Lycra",
+    "occasion": "Sangeet, Cocktail & Reception",
+    "shortDescription": "Contemporary cascading ruffle saree designed for effortless movement and modern flair.",
+    "description": "Explore trending Indo-western ruffle sarees on Amazon India made for sangeet nights and cocktail parties.",
+    "highlights": [
+      "Flowing multi-tier ruffle border",
+      "Lightweight stretch-georgette comfort",
+      "Quick fuss-free contemporary silhouette"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-23-ruffle.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Ruffle%20Saree%20Party%20Wear%20Women%20Georgette&tag=12345678910b4-21",
+    "verifiedPrice": 1249,
+    "verifiedOriginalPrice": 1899,
+    "verifiedDiscountText": "34% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 264,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-24-festive",
+    "slug": "saffron-orange-festive-silk-saree",
+    "name": "Festive Saree — Tangerine Orange Zari Butti Celebration Silk",
+    "department": "sarees",
+    "category": "Festive Sarees",
+    "subCategory": "Designer Silk Sarees",
+    "collectionTags": [
+      "best-selling-sarees",
+      "best-deals",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Festive Silk Blend Saree Gold Zari Women",
+    "priceTier": "budget",
+    "color": "Festive Orange",
+    "colorHex": "#F58200",
+    "fabric": "Art Silk Blend",
+    "occasion": "Diwali, Navratri & Family Pujas",
+    "shortDescription": "Vibrant festive orange silk saree adorned with woven gold zari motifs and rich border.",
+    "description": "Curated festive sarees on Amazon India delivering rich celebratory color and traditional zari borders at great value.",
+    "highlights": [
+      "Celebratory saffron-orange festive palette",
+      "Woven gold zari floral buttis throughout",
+      "Smart Amazon India festive deal"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-24-festive.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Festive%20Silk%20Blend%20Saree%20Gold%20Zari%20Women&tag=12345678910b4-21",
+    "verifiedPrice": 549,
+    "verifiedOriginalPrice": 1099,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 277,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-25-daily-wear",
+    "slug": "sky-grey-daily-wear-saree",
+    "name": "Daily Wear Saree — Ice Blue Lightweight Georgette Edition",
+    "department": "sarees",
+    "category": "Daily Wear Sarees",
+    "subCategory": "Lightweight Sarees",
+    "collectionTags": [
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Daily Wear Lightweight Georgette Saree Women",
+    "priceTier": "budget",
+    "color": "Ice Blue",
+    "colorHex": "#3B82F6",
+    "fabric": "Soft Poly Georgette",
+    "occasion": "Daily Wear, Office & Casual Outings",
+    "shortDescription": "Easy-care ice-blue everyday saree with understated border and all-day comfort.",
+    "description": "Browse top-rated daily wear sarees on Amazon India built for breathable everyday comfort, quick ironing, and crisp drape.",
+    "highlights": [
+      "Wrinkle-resistant easy-wash fabric",
+      "Clean contemporary blue print",
+      "Includes matching unstitched blouse piece"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-25-daily-wear.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Daily%20Wear%20Lightweight%20Georgette%20Saree%20Women&tag=12345678910b4-21",
+    "verifiedPrice": 749,
+    "verifiedOriginalPrice": 799,
+    "verifiedDiscountText": "6% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 316,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-26-traditional",
+    "slug": "emerald-gold-traditional-saree",
+    "name": "Traditional Saree — Heritage Green & Copper Zari Weave",
+    "department": "sarees",
+    "category": "Traditional Sarees",
+    "subCategory": "Handloom Sarees",
+    "collectionTags": [
+      "best-selling-sarees",
+      "wedding-fashion"
+    ],
+    "amazonSearchQuery": "Traditional Indian Silk Saree Women Amazon",
+    "priceTier": "mid",
+    "color": "Forest Emerald",
+    "colorHex": "#15803D",
+    "fabric": "Traditional Silk Cotton",
+    "occasion": "Pujas, Griha Pravesh & Festivals",
+    "shortDescription": "Timeless emerald traditional saree framed with copper-gold temple motifs.",
+    "description": "Discover classic traditional sarees on Amazon India honoring regional Indian handloom heritage.",
+    "highlights": [
+      "Heritage copper-gold woven borders",
+      "Soft breathable weave for long pujas",
+      "Includes matching contrast blouse piece"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-26-traditional.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Traditional%20Indian%20Silk%20Saree%20Women%20Amazon&tag=12345678910b4-21",
+    "verifiedPrice": 1249,
+    "verifiedOriginalPrice": 1899,
+    "verifiedDiscountText": "34% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 99,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-27-kalamkari",
+    "slug": "indigo-ochre-kalamkari-saree",
+    "name": "Kalamkari Saree — Indigo & Mustard Artisanal Print Silk",
+    "department": "sarees",
+    "category": "Kalamkari Sarees",
+    "subCategory": "Printed Sarees",
+    "collectionTags": [
+      "trending-sarees",
+      "best-deals",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Kalamkari Silk Saree Women Indigo",
+    "priceTier": "budget",
+    "color": "Indigo & Ochre",
+    "colorHex": "#0A3263",
+    "fabric": "Tussar Art Silk",
+    "occasion": "Office, Art Events & Festive Lunches",
+    "shortDescription": "Storybook Kalamkari mythological & botanical printed silk saree in indigo tones.",
+    "description": "Shop handcrafted-style Kalamkari printed sarees on Amazon India combining folk art motifs with soft silk drape.",
+    "highlights": [
+      "Traditional Kalamkari border storytelling",
+      "Rich indigo & ochre mineral-inspired tones",
+      "Great value Amazon India cultural pick"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-27-kalamkari.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Kalamkari%20Silk%20Saree%20Women%20Indigo&tag=12345678910b4-21",
+    "verifiedPrice": 399,
+    "verifiedOriginalPrice": 899,
+    "verifiedDiscountText": "56% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 303,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-28-mirror-work",
+    "slug": "royal-amber-mirror-work-saree",
+    "name": "Mirror Work Saree — Navratri & Sangeet Shimmer Border",
+    "department": "sarees",
+    "category": "Mirror Work Sarees",
+    "subCategory": "Party Wear Sarees",
+    "collectionTags": [
+      "party-wear",
+      "trending-sarees",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Mirror Work Saree Women Party Wear",
+    "priceTier": "mid",
+    "color": "Royal Amber",
+    "colorHex": "#D97706",
+    "fabric": "Georgette",
+    "occasion": "Sangeet, Garba & Evening Functions",
+    "shortDescription": "Festive georgette saree bordered with sparkling foil-mirror embroidery.",
+    "description": "Explore trending mirror work sarees on Amazon India designed to catch festive lights at sangeet and garba nights.",
+    "highlights": [
+      "Real-look mirror border with zari stitch",
+      "Fluid lightweight georgette pleats",
+      "Matches contrast embroidered blouses"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-28-mirror-work.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Mirror%20Work%20Saree%20Women%20Party%20Wear&tag=12345678910b4-21",
+    "verifiedPrice": 999,
+    "verifiedOriginalPrice": 2199,
+    "verifiedDiscountText": "55% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 99,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-29-satin",
+    "slug": "cobalt-liquid-satin-saree",
+    "name": "Satin Saree — Midnight Cobalt Liquid Satin Evening Drape",
+    "department": "sarees",
+    "category": "Satin Sarees",
+    "subCategory": "Designer Party Sarees",
+    "collectionTags": [
+      "party-wear",
+      "new-arrivals",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Plain Satin Silk Saree Women Cocktail Party",
+    "priceTier": "budget",
+    "color": "Midnight Cobalt",
+    "colorHex": "#1E3A8A",
+    "fabric": "Japan Satin Silk",
+    "occasion": "Cocktail Night & Farewell Party",
+    "shortDescription": "Sleek liquid-drape cobalt satin saree paired with statement contrast blouse fabric.",
+    "description": "Shop ultra-chic satin sarees on Amazon India offering glossy minimalist glamour for cocktail evenings.",
+    "highlights": [
+      "Mirror-smooth glossy satin texture",
+      "Lightweight zero-bulk silhouette",
+      "Great match for sequined designer blouses"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-29-satin.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Plain%20Satin%20Silk%20Saree%20Women%20Cocktail%20Party&tag=12345678910b4-21",
+    "verifiedPrice": 549,
+    "verifiedOriginalPrice": 1099,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 251,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-30-wedding-silk",
+    "slug": "royal-orange-zari-wedding-silk-saree",
+    "name": "Wedding Silk Saree — Sindoori Orange & Gold Brocade",
+    "department": "sarees",
+    "category": "Wedding Silk Sarees",
+    "subCategory": "Wedding Sarees",
+    "collectionTags": [
+      "wedding-fashion",
+      "best-selling-sarees",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Wedding Silk Saree Orange Gold Zari Women",
+    "priceTier": "premium",
+    "color": "Sindoori Orange",
+    "colorHex": "#EA580C",
+    "fabric": "Pure Blend Wedding Silk",
+    "occasion": "Bridal Phere & Family Weddings",
+    "shortDescription": "Regal celebratory orange silk weave detailed with full antique gold zari jaal.",
+    "description": "Discover grand wedding silk sarees on Amazon India made for pheras, bridal gifting, and auspicious rituals.",
+    "highlights": [
+      "Auspicious sindoori orange & gold palette",
+      "Richly woven broad bridal pallu",
+      "Includes matching jacquard blouse piece"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-30-wedding-silk.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Wedding%20Silk%20Saree%20Orange%20Gold%20Zari%20Women&tag=12345678910b4-21",
+    "verifiedPrice": 1899,
+    "verifiedOriginalPrice": 4599,
+    "verifiedDiscountText": "59% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 112,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-31-south-indian",
+    "slug": "kasavu-gold-south-indian-saree",
+    "name": "South Indian Saree — Ivory Kasavu & Royal Zari Border",
+    "department": "sarees",
+    "category": "South Indian Sarees",
+    "subCategory": "Traditional Sarees",
+    "collectionTags": [
+      "best-selling-sarees",
+      "best-deals"
+    ],
+    "amazonSearchQuery": "South Indian Kasavu Tissue Silk Saree Women",
+    "priceTier": "budget",
+    "color": "Ivory & Gold",
+    "colorHex": "#EAB308",
+    "fabric": "Kerala Cotton Silk",
+    "occasion": "Onam, Temple Visits & Weddings",
+    "shortDescription": "Classic ivory South Indian saree accented with broad luminous gold kasavu border.",
+    "description": "Browse timeless South Indian kasavu and zari-bordered sarees on Amazon India.",
+    "highlights": [
+      "Classic ivory body with radiant gold border",
+      "Graceful traditional temple aesthetic",
+      "Lightweight and breathable for ceremonies"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-31-south-indian.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=South%20Indian%20Kasavu%20Tissue%20Silk%20Saree%20Women&tag=12345678910b4-21",
+    "verifiedPrice": 449,
+    "verifiedOriginalPrice": 949,
+    "verifiedDiscountText": "53% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 112,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-32-designer-party",
+    "slug": "emerald-glam-designer-party-saree",
+    "name": "Designer Party Saree — Emerald Cutwork & Bead Border",
+    "department": "sarees",
+    "category": "Designer Party Sarees",
+    "subCategory": "Party Wear Sarees",
+    "collectionTags": [
+      "party-wear",
+      "trending-sarees"
+    ],
+    "amazonSearchQuery": "Designer Party Wear Saree Cutwork Bead Border",
+    "priceTier": "mid",
+    "color": "Emerald Navy",
+    "colorHex": "#047857",
+    "fabric": "Premium Georgette",
+    "occasion": "Cocktail Night & Engagement",
+    "shortDescription": "Modern scalloped cutwork saree beaded with subtle metallic accents.",
+    "description": "Shop curated designer party sarees on Amazon India engineered for contemporary evening sophistication.",
+    "highlights": [
+      "Hand-finished look scalloped cutwork border",
+      "Soft graceful georgette pleating",
+      "Statement evening cocktail styling"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-32-designer-party.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Designer%20Party%20Wear%20Saree%20Cutwork%20Bead%20Border&tag=12345678910b4-21",
+    "verifiedPrice": 999,
+    "verifiedOriginalPrice": 2199,
+    "verifiedDiscountText": "55% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 138,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-33-lightweight",
+    "slug": "sky-mint-lightweight-saree",
+    "name": "Lightweight Saree — Featherlight Pastel Sky Crinkle Silk",
+    "department": "sarees",
+    "category": "Lightweight Sarees",
+    "subCategory": "Daily Wear Sarees",
+    "collectionTags": [
+      "best-deals",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Lightweight Soft Silk Saree Women Travel Friendly",
+    "priceTier": "budget",
+    "color": "Sky Teal",
+    "colorHex": "#0284C7",
+    "fabric": "Soft Crinkle Georgette",
+    "occasion": "Work, Travel & Day Outings",
+    "shortDescription": "Travel-friendly zero-creasing lightweight saree you can drape in five minutes.",
+    "description": "Explore breezy lightweight sarees on Amazon India ideal for all-day comfort and travel packing.",
+    "highlights": [
+      "Ultra-compact zero-wrinkle travel fabric",
+      "Soft pastel border finish",
+      "All-day comfort under 400g weight"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-33-lightweight.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Lightweight%20Soft%20Silk%20Saree%20Women%20Travel%20Friendly&tag=12345678910b4-21",
+    "verifiedPrice": 599,
+    "verifiedOriginalPrice": 1199,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 99,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-34-sequin",
+    "slug": "midnight-sparkle-sequin-saree",
+    "name": "Sequin Saree — Starlight Navy All-Over Sequin Cocktail Drape",
+    "department": "sarees",
+    "category": "Sequin Sarees",
+    "subCategory": "Party Wear Sarees",
+    "collectionTags": [
+      "party-wear",
+      "trending-sarees",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Sequin Saree Women Cocktail Party Wear",
+    "priceTier": "mid",
+    "color": "Starlight Navy",
+    "colorHex": "#061A35",
+    "fabric": "Sequin Embroidered Georgette",
+    "occasion": "Cocktail Party, Reception & New Year",
+    "shortDescription": "Dazzling starlight navy saree scattered with micro-sequins for high-glam evenings.",
+    "description": "Discover shimmering celebrity-style sequin sarees on Amazon India built for unforgettable cocktail nights.",
+    "highlights": [
+      "All-over shimmer micro-sequin work",
+      "Soft inner border backing for skin comfort",
+      "Includes matching sequin-accented blouse fabric"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-34-sequin.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Sequin%20Saree%20Women%20Cocktail%20Party%20Wear&tag=12345678910b4-21",
+    "verifiedPrice": 1149,
+    "verifiedOriginalPrice": 1699,
+    "verifiedDiscountText": "32% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 264,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sar-35-premium-bridal",
+    "slug": "royal-gold-premium-bridal-saree",
+    "name": "Premium Bridal Saree — Maharani Heavy Zari Wedding Edition",
+    "department": "sarees",
+    "category": "Premium Bridal Sarees",
+    "subCategory": "Wedding Sarees",
+    "collectionTags": [
+      "wedding-fashion",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Premium Bridal Silk Saree Heavy Zari Work Women",
+    "priceTier": "premium",
+    "color": "Maharani Gold",
+    "colorHex": "#B45309",
+    "fabric": "Pure Silk Brocade Blend",
+    "occasion": "Bridal Ceremony & Grand Reception",
+    "shortDescription": "Opulent bridal brocade saree featuring meenakari accents and grand wedding pallu.",
+    "description": "Browse flagship bridal saree collections on Amazon India crafted for weddings, trousseau gifting, and receptions.",
+    "highlights": [
+      "Ornate meenakari & antique zari jaal weave",
+      "Statement bridal border with tassel edge",
+      "Includes rich brocade blouse fabric"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sar-35-premium-bridal.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Premium%20Bridal%20Silk%20Saree%20Heavy%20Zari%20Work%20Women&tag=12345678910b4-21",
+    "verifiedPrice": 2599,
+    "verifiedOriginalPrice": 2999,
+    "verifiedDiscountText": "13% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 138,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-01-designer-kurti",
+    "slug": "royal-embroidered-designer-kurti",
+    "name": "Designer Kurti — Zari Yoke Embroidered Straight Festive Kurti",
+    "department": "women",
+    "category": "Designer Kurtis",
+    "subCategory": "Kurti Pant Sets",
+    "collectionTags": [
+      "designer-kurtis",
+      "womens-ethnic",
+      "recommended",
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Designer Embroidered Silk Kurti Women",
+    "priceTier": "mid",
+    "color": "Deep Festive",
+    "colorHex": "#0A3263",
+    "fabric": "Silk Blend",
+    "occasion": "Festive, Puja & Office Celebrations",
+    "shortDescription": "Tailored silk-blend designer kurti accented with antique gold neckline embroidery.",
+    "description": "Curated from bestselling designer kurtis on Amazon India—combining crisp straight-cut tailoring with artisanal zari embroidery.",
+    "highlights": [
+      "Intricate antique gold neckline & sleeve embroidery",
+      "Comfortable breathable inner lining",
+      "Check verified sizing XS to XXL on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-01-designer-kurti.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Designer%20Embroidered%20Silk%20Kurti%20Women&tag=12345678910b4-21",
+    "verifiedPrice": 1249,
+    "verifiedOriginalPrice": 1899,
+    "verifiedDiscountText": "34% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 138,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-02-cotton-kurti",
+    "slug": "indigo-jaipur-cotton-kurti",
+    "name": "Cotton Kurti — Jaipur Indigo Block-Print Pure Cotton Kurti",
+    "department": "women",
+    "category": "Cotton Kurtis",
+    "subCategory": "Designer Kurtis",
+    "collectionTags": [
+      "designer-kurtis",
+      "best-deals",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Jaipur Block Print Pure Cotton Kurti Women",
+    "priceTier": "budget",
+    "color": "Indigo White",
+    "colorHex": "#0A3263",
+    "fabric": "100% Pure Cotton",
+    "occasion": "Daily Wear, College & Office",
+    "shortDescription": "Airy Jaipur-inspired handblock cotton kurti with crisp indigo print and lace trim.",
+    "description": "Shop breathable pure cotton kurtis on Amazon India made for Indian summers and effortless everyday styling.",
+    "highlights": [
+      "100% breathable pure cambric cotton",
+      "Artisanal floral block print motif",
+      "Pairs seamlessly with leggings or palazzos"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-02-cotton-kurti.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Jaipur%20Block%20Print%20Pure%20Cotton%20Kurti%20Women&tag=12345678910b4-21",
+    "verifiedPrice": 549,
+    "verifiedOriginalPrice": 1099,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 112,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-03-anarkali-kurti",
+    "slug": "ivory-chanderi-anarkali-kurti",
+    "name": "Anarkali Kurti — Ivory & Gold Chanderi Flared Kurti Set",
+    "department": "women",
+    "category": "Anarkali Kurtis",
+    "subCategory": "Festive Suits",
+    "collectionTags": [
+      "designer-kurtis",
+      "womens-ethnic",
+      "wedding-fashion",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Ivory Chanderi Anarkali Kurti Suit Set Women",
+    "priceTier": "mid",
+    "color": "Ivory Gold",
+    "colorHex": "#EAB308",
+    "fabric": "Chanderi Silk",
+    "occasion": "Engagement, Puja & Festive Evenings",
+    "shortDescription": "Gracefully flared ivory Chanderi Anarkali paired with scalloped bordered dupatta.",
+    "description": "Discover floor-skimming Anarkali kurtis and suit sets on Amazon India crafted for timeless festive elegance.",
+    "highlights": [
+      "Flared kalidar Anarkali silhouette",
+      "Sheer organza dupatta with scalloped edge",
+      "Comfort-fit cotton voile lining"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-03-anarkali-kurti.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Ivory%20Chanderi%20Anarkali%20Kurti%20Suit%20Set%20Women&tag=12345678910b4-21",
+    "verifiedPrice": 1299,
+    "verifiedOriginalPrice": 1849,
+    "verifiedDiscountText": "30% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 138,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-04-kurti-pant-set",
+    "slug": "navy-zari-kurti-pant-set",
+    "name": "Kurti Pant Set — Royal Navy 3-Piece Embroidered Suit",
+    "department": "women",
+    "category": "Kurti Pant Sets",
+    "subCategory": "Straight Kurta Sets",
+    "collectionTags": [
+      "designer-kurtis",
+      "womens-ethnic",
+      "new-arrivals",
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Women Navy Embroidered Kurti Pant Set Dupatta",
+    "priceTier": "mid",
+    "color": "Royal Navy",
+    "colorHex": "#061A35",
+    "fabric": "Viscose Silk Blend",
+    "occasion": "Office Festive & Family Dinners",
+    "shortDescription": "Coordinated 3-piece navy kurti, tailored cigarette pants, and sheer bordered dupatta.",
+    "description": "Explore complete ready-to-wear kurti pant sets on Amazon India offering effortless festive dressing.",
+    "highlights": [
+      "Complete 3-piece stitched Kurti, Pant & Dupatta",
+      "Tailored ankle-length trousers with pocket",
+      "Crisp gold embroidery accents"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-04-kurti-pant-set.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Navy%20Embroidered%20Kurti%20Pant%20Set%20Dupatta&tag=12345678910b4-21",
+    "verifiedPrice": 1099,
+    "verifiedOriginalPrice": 1499,
+    "verifiedDiscountText": "27% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 138,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-05-palazzo-suit-set",
+    "slug": "teal-gotta-patti-palazzo-suit",
+    "name": "Palazzo Suit — Peacock Teal Gotta Patti Kurta Set",
+    "department": "women",
+    "category": "Palazzo Suits",
+    "subCategory": "Festive Suits",
+    "collectionTags": [
+      "womens-ethnic",
+      "best-deals",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Women Gotta Patti Kurta Palazzo Suit Set",
+    "priceTier": "budget",
+    "color": "Peacock Teal",
+    "colorHex": "#0F766E",
+    "fabric": "Rayon Slub",
+    "occasion": "Festivals, Haldi & Daytime Functions",
+    "shortDescription": "Vibrant teal straight kurta paired with wide-leg flared gotta-border palazzos.",
+    "description": "Shop comfortable palazzo suit sets on Amazon India crafted for graceful movement and everyday festive charm.",
+    "highlights": [
+      "Wide-leg breathable palazzo trousers",
+      "Delicate antique gold gotta lace accents",
+      "Complete with matching dupatta"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-05-palazzo-suit-set.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Gotta%20Patti%20Kurta%20Palazzo%20Suit%20Set&tag=12345678910b4-21",
+    "verifiedPrice": 549,
+    "verifiedOriginalPrice": 1099,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 164,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-06-straight-kurta-set",
+    "slug": "ice-blue-chikankari-straight-kurta-set",
+    "name": "Straight Kurta Set — Sky Blue Chikankari Linen Blend",
+    "department": "women",
+    "category": "Straight Kurta Sets",
+    "subCategory": "Ethnic Dresses",
+    "collectionTags": [
+      "designer-kurtis",
+      "womens-ethnic",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Sky Blue Chikankari Straight Kurta Pant Set Women",
+    "priceTier": "mid",
+    "color": "Sky Blue",
+    "colorHex": "#2563EB",
+    "fabric": "Georgette & Mulmul",
+    "occasion": "Brunch, Puja & Smart Workwear",
+    "shortDescription": "Lakhnavi chikankari-inspired sky-blue straight kurta set with matching pants.",
+    "description": "Curated straight kurta sets on Amazon India blending cool pastel tones with intricate tonal threadwork.",
+    "highlights": [
+      "Intricate Lakhnavi-style tonal embroidery",
+      "Breathable inner slip included",
+      "Versatile daytime festive shade"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-06-straight-kurta-set.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Sky%20Blue%20Chikankari%20Straight%20Kurta%20Pant%20Set%20Women&tag=12345678910b4-21",
+    "verifiedPrice": 1149,
+    "verifiedOriginalPrice": 1699,
+    "verifiedDiscountText": "32% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 190,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-07-sharara-suit",
+    "slug": "royal-gold-sharara-suit-set",
+    "name": "Sharara Suit — Embroidered Silk Festive Sharara Set",
+    "department": "women",
+    "category": "Sharara Suits",
+    "subCategory": "Festive Suits",
+    "collectionTags": [
+      "womens-ethnic",
+      "party-wear",
+      "wedding-fashion",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Embroidered Silk Sharara Suit Set Women Wedding",
+    "priceTier": "premium",
+    "color": "Royal Heritage",
+    "colorHex": "#0A3263",
+    "fabric": "Silk Chanderi Blend",
+    "occasion": "Sangeet, Eid, Diwali & Weddings",
+    "shortDescription": "Ornate embroidered kurti paired with voluminous zari-bordered sharara pants and dupatta.",
+    "description": "Explore bestselling embroidered sharara suit sets on Amazon India crafted for wedding sangeets and festive celebrations.",
+    "highlights": [
+      "Voluminous flared sharara trousers",
+      "Gold zari floral border along hem and sleeves",
+      "Includes sheer embellished dupatta"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-07-sharara-suit.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Embroidered%20Silk%20Sharara%20Suit%20Set%20Women%20Wedding&tag=12345678910b4-21",
+    "verifiedPrice": 2599,
+    "verifiedOriginalPrice": 2999,
+    "verifiedDiscountText": "13% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 112,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-08-salwar-suit",
+    "slug": "emerald-banarasi-salwar-suit",
+    "name": "Salwar Suit — Emerald Banarasi Woven Suit with Dupatta",
+    "department": "women",
+    "category": "Salwar Suits",
+    "subCategory": "Embroidered Suits",
+    "collectionTags": [
+      "womens-ethnic",
+      "wedding-fashion"
+    ],
+    "amazonSearchQuery": "Women Banarasi Silk Salwar Suit Dupatta Set",
+    "priceTier": "mid",
+    "color": "Forest Emerald",
+    "colorHex": "#15803D",
+    "fabric": "Banarasi Jacquard Silk",
+    "occasion": "Weddings, Karwa Chauth & Pujas",
+    "shortDescription": "Traditional emerald Banarasi weave salwar suit paired with rich zari dupatta.",
+    "description": "Discover classic salwar kameez suit sets on Amazon India combining heritage Banarasi weaving with comfortable tailoring.",
+    "highlights": [
+      "Rich woven zari jacquard kurta fabric",
+      "Matching contrast bottom & dupatta",
+      "Check stitched & semi-stitched options on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-08-salwar-suit.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Banarasi%20Silk%20Salwar%20Suit%20Dupatta%20Set&tag=12345678910b4-21",
+    "verifiedPrice": 1299,
+    "verifiedOriginalPrice": 1849,
+    "verifiedDiscountText": "30% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 99,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-09-party-gown",
+    "slug": "champagne-pleated-party-wear-gown",
+    "name": "Party Wear Gown — Pleated Satin Reception & Evening Gown",
+    "department": "women",
+    "category": "Party Wear Gowns",
+    "subCategory": "Party Wear Dresses",
+    "collectionTags": [
+      "party-wear",
+      "new-arrivals",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Women Pleated Party Wear Evening Gown Amazon",
+    "priceTier": "mid",
+    "color": "Blush Champagne",
+    "colorHex": "#F58200",
+    "fabric": "Satin Georgette",
+    "occasion": "Reception, Cocktail & Formal Gala",
+    "shortDescription": "Floor-length pleated evening gown highlighted with metallic waist embellishment.",
+    "description": "Curated party wear gowns on Amazon India offering sweeping silhouettes and red-carpet shimmer for formal evenings.",
+    "highlights": [
+      "Fluid floor-length pleated drape",
+      "Shimmering embroidered waistline belt",
+      "Available across sizes XS to XXL on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-09-party-gown.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Pleated%20Party%20Wear%20Evening%20Gown%20Amazon&tag=12345678910b4-21",
+    "verifiedPrice": 1199,
+    "verifiedOriginalPrice": 1799,
+    "verifiedDiscountText": "33% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 316,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-10-designer-lehenga",
+    "slug": "royal-zari-designer-lehenga-choli",
+    "name": "Designer Lehenga — Heritage Zari Bridal & Sangeet Choli Set",
+    "department": "women",
+    "category": "Designer Lehengas",
+    "subCategory": "Wedding Dresses",
+    "collectionTags": [
+      "wedding-fashion",
+      "party-wear",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Zari Embroidered Designer Lehenga Choli Women",
+    "priceTier": "premium",
+    "color": "Bridal Crimson",
+    "colorHex": "#9E2A2B",
+    "fabric": "Raw Silk & Velvet",
+    "occasion": "Bridal, Sangeet & Bridesmaid",
+    "shortDescription": "Grand flared designer lehenga adorned with zardozi-inspired panels and scalloped dupatta.",
+    "description": "Shop bestselling bridal and bridesmaid designer lehengas on Amazon India crafted with multi-panel flare and antique gold detailing.",
+    "highlights": [
+      "Architectural multi-kalidar flared lehenga skirt",
+      "Coordinated embroidered choli & sheer dupatta",
+      "Statement wedding & reception centerpiece"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-10-designer-lehenga.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Zari%20Embroidered%20Designer%20Lehenga%20Choli%20Women&tag=12345678910b4-21",
+    "verifiedPrice": 2599,
+    "verifiedOriginalPrice": 2999,
+    "verifiedDiscountText": "13% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 164,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-11-western-dress",
+    "slug": "pleated-floral-western-dress",
+    "name": "Western Dress — Fit & Flare Pleated Midi Dress",
+    "department": "women",
+    "category": "Western Dresses",
+    "subCategory": "Casual Dresses",
+    "collectionTags": [
+      "new-arrivals",
+      "party-wear",
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Women Floral Fit and Flare Midi Western Dress",
+    "priceTier": "budget",
+    "color": "Pastel Floral",
+    "colorHex": "#2563EB",
+    "fabric": "Soft Georgette Crepe",
+    "occasion": "Brunch, Vacation & Date Night",
+    "shortDescription": "Breezy fit-and-flare western midi dress with sculpted waist and flowing hem.",
+    "description": "Explore modern women’s western dresses on Amazon India featuring flattering silhouettes and effortless day-to-evening appeal.",
+    "highlights": [
+      "Flattering cinched waist & A-line midi flare",
+      "Breathable soft crepe lining",
+      "Check verified reviews and sizes on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-11-western-dress.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Floral%20Fit%20and%20Flare%20Midi%20Western%20Dress&tag=12345678910b4-21",
+    "verifiedPrice": 649,
+    "verifiedOriginalPrice": 699,
+    "verifiedDiscountText": "7% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 125,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-12-floral-maxi-dress",
+    "slug": "coral-peach-floral-maxi-dress",
+    "name": "Floral Maxi Dress — Sunlit Botanical Tiered Summer Maxi",
+    "department": "women",
+    "category": "Floral Maxi Dresses",
+    "subCategory": "Casual Dresses",
+    "collectionTags": [
+      "new-arrivals",
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Women Floral Tiered Maxi Dress Summer Amazon",
+    "priceTier": "budget",
+    "color": "Warm Coral",
+    "colorHex": "#EA580C",
+    "fabric": "Viscose Georgette",
+    "occasion": "Resort, Brunch & Summer Parties",
+    "shortDescription": "Flowing tiered maxi dress printed with sunlit botanical florals.",
+    "description": "Curated women’s floral maxi dresses on Amazon India crafted for holiday travel, garden brunches, and breezy evenings.",
+    "highlights": [
+      "Multi-tier ankle-skimming maxi silhouette",
+      "Lightweight breathable summer fabric",
+      "Effortless slip-on resort polish"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-12-floral-maxi-dress.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Floral%20Tiered%20Maxi%20Dress%20Summer%20Amazon&tag=12345678910b4-21",
+    "verifiedPrice": 749,
+    "verifiedOriginalPrice": 799,
+    "verifiedDiscountText": "6% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 177,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-13-coord-set",
+    "slug": "navy-satin-womens-coord-set",
+    "name": "Women's Co-ord Set — Navy Crepe Tailored Tunic & Trousers",
+    "department": "women",
+    "category": "Women's Co-ord Sets",
+    "subCategory": "Western Dresses",
+    "collectionTags": [
+      "new-arrivals",
+      "party-wear",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Women Satin Printed Co-ord Set Shirt Pant",
+    "priceTier": "mid",
+    "color": "Deep Navy",
+    "colorHex": "#061A35",
+    "fabric": "Satin Crepe",
+    "occasion": "Travel, Dinner Parties & Smart Casual",
+    "shortDescription": "Chic two-piece relaxed tunic and wide-leg trouser co-ord set in lustrous navy crepe.",
+    "description": "Shop matching women’s co-ord sets on Amazon India designed for airport style, dinner dates, and contemporary workwear.",
+    "highlights": [
+      "Matching collar tunic & relaxed wide-leg pants",
+      "Lustrous crease-resistant satin crepe",
+      "Wear together or style separately"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-13-coord-set.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Satin%20Printed%20Co-ord%20Set%20Shirt%20Pant&tag=12345678910b4-21",
+    "verifiedPrice": 1249,
+    "verifiedOriginalPrice": 1899,
+    "verifiedDiscountText": "34% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 303,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-14-ethnic-wear-dress",
+    "slug": "teal-gold-ethnic-dress",
+    "name": "Ethnic Dress — Royal Teal Foil-Print Flared Festive Gown",
+    "department": "women",
+    "category": "Ethnic Dresses",
+    "subCategory": "Festive Suits",
+    "collectionTags": [
+      "womens-ethnic",
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Women Ethnic Flared Maxi Dress Festive Gown",
+    "priceTier": "budget",
+    "color": "Royal Teal",
+    "colorHex": "#0F766E",
+    "fabric": "Rayon Cotton Blend",
+    "occasion": "Festivals, Garba & Family Functions",
+    "shortDescription": "Swirling ankle-length ethnic dress accented with gold block motifs.",
+    "description": "Discover comfortable Indo-ethnic dresses on Amazon India that pair traditional motifs with one-piece ease.",
+    "highlights": [
+      "Generous flared ghera skirt",
+      "Delicate gold border motifs",
+      "Easy one-piece festive comfort"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-14-ethnic-wear-dress.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Ethnic%20Flared%20Maxi%20Dress%20Festive%20Gown&tag=12345678910b4-21",
+    "verifiedPrice": 449,
+    "verifiedOriginalPrice": 949,
+    "verifiedDiscountText": "53% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 177,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-15-party-wear-dress",
+    "slug": "cobalt-velvet-party-wear-dress",
+    "name": "Party Wear Dress — Midnight Sapphire Draped Cocktail Dress",
+    "department": "women",
+    "category": "Party Wear Dresses",
+    "subCategory": "Party Wear Gowns",
+    "collectionTags": [
+      "party-wear",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Women Navy Blue Cocktail Party Wear Dress",
+    "priceTier": "mid",
+    "color": "Midnight Sapphire",
+    "colorHex": "#1E3A8A",
+    "fabric": "Velvet Georgette",
+    "occasion": "Cocktail Night, Birthday & Evening Party",
+    "shortDescription": "Chic draped midi party dress with subtle shimmer sleeves and sculpted silhouette.",
+    "description": "Explore standout party wear dresses on Amazon India tailored for evening celebrations and festive gatherings.",
+    "highlights": [
+      "Subtle shimmer texture for evening lighting",
+      "Flattering draped bodice",
+      "Pairs cleanly with metallic heels"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-15-party-wear-dress.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Navy%20Blue%20Cocktail%20Party%20Wear%20Dress&tag=12345678910b4-21",
+    "verifiedPrice": 999,
+    "verifiedOriginalPrice": 2199,
+    "verifiedDiscountText": "55% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 164,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-16-womens-tops",
+    "slug": "ivory-schiffli-womens-top",
+    "name": "Women's Tops — Soft Cream Schiffli Embroidered Peplum Top",
+    "department": "women",
+    "category": "Women's Tops",
+    "subCategory": "Short Kurtis",
+    "collectionTags": [
+      "best-deals",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Women Embroidered Cotton Peplum Top Tunic",
+    "priceTier": "budget",
+    "color": "Ivory Blue",
+    "colorHex": "#2563EB",
+    "fabric": "Pure Cotton Schiffli",
+    "occasion": "Casual Chic, Office & Coffee Dates",
+    "shortDescription": "Crisp cotton schiffli top with scalloped sleeves and tailored waist.",
+    "description": "Browse stylish everyday women’s tops and tunics on Amazon India combining breathable fabrics with modern cuts.",
+    "highlights": [
+      "Delicate eyelet schiffli embroidery",
+      "Breathable cotton comfort for all seasons",
+      "Pairs cleanly with jeans or trousers"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-16-womens-tops.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Embroidered%20Cotton%20Peplum%20Top%20Tunic&tag=12345678910b4-21",
+    "verifiedPrice": 549,
+    "verifiedOriginalPrice": 1099,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 99,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-17-long-kurti",
+    "slug": "navy-gold-long-kurti",
+    "name": "Long Kurti — Navy Gold-Buttoned Floor-Length Jacket Kurti",
+    "department": "women",
+    "category": "Long Kurtis",
+    "subCategory": "Designer Kurtis",
+    "collectionTags": [
+      "designer-kurtis",
+      "womens-ethnic"
+    ],
+    "amazonSearchQuery": "Women Long Straight Front Slit Kurti Ethnic",
+    "priceTier": "budget",
+    "color": "Navy Blue",
+    "colorHex": "#061A35",
+    "fabric": "Rayon Silk",
+    "occasion": "College Festive & Evening Outings",
+    "shortDescription": "Sleek floor-skimming long kurti featuring front slit and antique gold button placket.",
+    "description": "Curated long kurtis on Amazon India offering lengthening vertical silhouettes perfect with palazzos or skirts.",
+    "highlights": [
+      "Elongating front-slit tunic silhouette",
+      "Metallic button & piping detail",
+      "Style solo as a dress or over palazzos"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-17-long-kurti.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Long%20Straight%20Front%20Slit%20Kurti%20Ethnic&tag=12345678910b4-21",
+    "verifiedPrice": 699,
+    "verifiedOriginalPrice": 1299,
+    "verifiedDiscountText": "46% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 316,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-18-short-kurti",
+    "slug": "coral-chikankari-short-kurti",
+    "name": "Short Kurti — Coral Peach Chikankari Daily Cotton Tunic",
+    "department": "women",
+    "category": "Short Kurtis",
+    "subCategory": "Women's Tops",
+    "collectionTags": [
+      "designer-kurtis",
+      "best-deals",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Women Short Chikankari Kurti Tunic Jeans Top",
+    "priceTier": "budget",
+    "color": "Warm Coral",
+    "colorHex": "#EA580C",
+    "fabric": "Cotton Modal",
+    "occasion": "Campus, Work & Casual Fridays",
+    "shortDescription": "Breezy hip-length tunic with delicate floral embroidery—ideal with jeans or trousers.",
+    "description": "Shop trending short kurtis on Amazon India crafted for effortless fusion styling with denim and palazzos.",
+    "highlights": [
+      "Soft cotton-modal summer blend",
+      "Delicate floral neckline stitchery",
+      "Easy Indo-western daily staple"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-18-short-kurti.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Short%20Chikankari%20Kurti%20Tunic%20Jeans%20Top&tag=12345678910b4-21",
+    "verifiedPrice": 549,
+    "verifiedOriginalPrice": 1099,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 99,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-19-nightwear",
+    "slug": "sky-mulmul-cotton-womens-nightwear",
+    "name": "Women's Nightwear — Ice Blue Pure Cotton Lounge Pajama Set",
+    "department": "women",
+    "category": "Women's Nightwear",
+    "subCategory": "Casual Dresses",
+    "collectionTags": [
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Women Pure Cotton Printed Night Suit Pajama Set",
+    "priceTier": "budget",
+    "color": "Ice Blue",
+    "colorHex": "#3B82F6",
+    "fabric": "100% Combed Mulmul Cotton",
+    "occasion": "Home Lounge & Peaceful Sleep",
+    "shortDescription": "Ultra-soft breathable cotton two-piece shirt and pajama nightwear set.",
+    "description": "Curated soft cotton nightwear sets on Amazon India crafted for year-round breathability and relaxed evening comfort.",
+    "highlights": [
+      "Pre-washed ultra-soft cotton fabric",
+      "Relaxed button-down top & elastic trouser",
+      "Check verified sizes and prints on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-19-nightwear.jpg",
+      "objectPosition": "center center"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Pure%20Cotton%20Printed%20Night%20Suit%20Pajama%20Set&tag=12345678910b4-21",
+    "verifiedPrice": 599,
+    "verifiedOriginalPrice": 1199,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 303,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-20-leggings",
+    "slug": "navy-ivory-stretch-leggings",
+    "name": "Leggings — Deep Navy & Ivory 4-Way Stretch Cotton Leggings",
+    "department": "women",
+    "category": "Leggings",
+    "subCategory": "Ethnic Dresses",
+    "collectionTags": [
+      "best-deals",
+      "womens-ethnic"
+    ],
+    "amazonSearchQuery": "Women Cotton Lycra Churidar Ankle Leggings",
+    "priceTier": "budget",
+    "color": "Navy Blue",
+    "colorHex": "#061A35",
+    "fabric": "95% Cotton 5% Elastane",
+    "occasion": "Daily Ethnic Pairing",
+    "shortDescription": "Anti-pill, 4-way stretch bio-washed cotton churidar and ankle leggings for kurtis.",
+    "description": "Essential wardrobe basics on Amazon India—opaque cotton-lycra leggings tailored for kurtis, tunics, and Anarkalis.",
+    "highlights": [
+      "Opaque 4-way stretch cotton-elastane knit",
+      "Soft elasticated waistband for zero pinch",
+      "Available in navy, black, ivory & festive shades"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-20-leggings.jpg",
+      "objectPosition": "center center"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Cotton%20Lycra%20Churidar%20Ankle%20Leggings&tag=12345678910b4-21",
+    "verifiedPrice": 499,
+    "verifiedOriginalPrice": 999,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 290,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-21-designer-dupatta",
+    "slug": "gold-navy-designer-dupatta",
+    "name": "Designer Dupatta — Gold & Midnight Blue Banarasi Zari Wrap",
+    "department": "women",
+    "category": "Designer Dupattas",
+    "subCategory": "Ethnic Dresses",
+    "collectionTags": [
+      "womens-ethnic",
+      "wedding-fashion",
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Banarasi Silk Zari Designer Dupatta Women",
+    "priceTier": "budget",
+    "color": "Gold & Navy",
+    "colorHex": "#D97706",
+    "fabric": "Banarasi Art Silk",
+    "occasion": "Weddings, Pujas & Festive Layering",
+    "shortDescription": "Luminous zari-woven Banarasi dupatta with tassels to elevate solid kurtis and lehengas.",
+    "description": "Shop woven Banarasi and organza designer dupattas on Amazon India for instant festive elevation.",
+    "highlights": [
+      "Full 2.4m drape with hand-knotted tassels",
+      "Rich antique gold zari jaal weave",
+      "Instantly transforms plain kurta sets"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-21-designer-dupatta.jpg",
+      "objectPosition": "center center"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Banarasi%20Silk%20Zari%20Designer%20Dupatta%20Women&tag=12345678910b4-21",
+    "verifiedPrice": 699,
+    "verifiedOriginalPrice": 1299,
+    "verifiedDiscountText": "46% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 164,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-22-festive-wear-suit",
+    "slug": "emerald-gold-festive-suit",
+    "name": "Festive Suit — Emerald Chanderi Embroidered Kurta & Organza Set",
+    "department": "women",
+    "category": "Festive Suits",
+    "subCategory": "Salwar Suits",
+    "collectionTags": [
+      "womens-ethnic",
+      "party-wear",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Women Festive Wear Embroidered Kurta Suit Set",
+    "priceTier": "mid",
+    "color": "Emerald Gold",
+    "colorHex": "#047857",
+    "fabric": "Chanderi Silk Blend",
+    "occasion": "Diwali, Rakhi & Festive Evenings",
+    "shortDescription": "Luminous emerald embroidered suit set finished with sheer scalloped organza dupatta.",
+    "description": "Curated festive suits on Amazon India crafted for celebrations with radiant embroidery and comfortable fits.",
+    "highlights": [
+      "Tonal sequin & zari neckline artistry",
+      "Lightweight organza dupatta included",
+      "Breathable cotton lining inside kurta"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-22-festive-wear-suit.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Festive%20Wear%20Embroidered%20Kurta%20Suit%20Set&tag=12345678910b4-21",
+    "verifiedPrice": 999,
+    "verifiedOriginalPrice": 2199,
+    "verifiedDiscountText": "55% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 177,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-23-wedding-wear-dress",
+    "slug": "crimson-zari-wedding-dress",
+    "name": "Wedding Dress — Royal Scarlet Zari Brocade Floor-Length Gown",
+    "department": "women",
+    "category": "Wedding Dresses",
+    "subCategory": "Designer Lehengas",
+    "collectionTags": [
+      "wedding-fashion",
+      "party-wear",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Women Indian Wedding Wear Ethnic Gown Dress",
+    "priceTier": "premium",
+    "color": "Royal Scarlet",
+    "colorHex": "#B91C1C",
+    "fabric": "Silk Jacquard",
+    "occasion": "Sangeet, Mehndi & Reception",
+    "shortDescription": "Regal floor-sweeping ethnic wedding dress styled with woven gold zari flare.",
+    "description": "Discover statement Indian wedding wear dresses and gowns on Amazon India created for effortless reception glamour.",
+    "highlights": [
+      "Voluminous floor-length festive silhouette",
+      "Antique gold zari hem border",
+      "Ideal Indo-western wedding guest pick"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-23-wedding-wear-dress.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Indian%20Wedding%20Wear%20Ethnic%20Gown%20Dress&tag=12345678910b4-21",
+    "verifiedPrice": 2599,
+    "verifiedOriginalPrice": 2999,
+    "verifiedDiscountText": "13% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 190,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-24-embroidered-suit",
+    "slug": "navy-kashmiri-embroidered-suit",
+    "name": "Embroidered Suit — Midnight Navy Kashmiri-Style Resham Suit",
+    "department": "women",
+    "category": "Embroidered Suits",
+    "subCategory": "Salwar Suits",
+    "collectionTags": [
+      "womens-ethnic",
+      "wedding-fashion"
+    ],
+    "amazonSearchQuery": "Women Heavy Embroidered Salwar Suit Set",
+    "priceTier": "mid",
+    "color": "Midnight Navy",
+    "colorHex": "#061A35",
+    "fabric": "Silk Georgette",
+    "occasion": "Evening Weddings & Winter Festivities",
+    "shortDescription": "Intricately embroidered navy kurta, straight pant, and bordered dupatta ensemble.",
+    "description": "Browse richly embroidered women’s salwar suits on Amazon India crafted for festive evenings and family celebrations.",
+    "highlights": [
+      "Artisanal floral resham & zari embroidery",
+      "Coordinated 3-piece stitched set",
+      "Check live sizing and seller reviews on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-24-embroidered-suit.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Heavy%20Embroidered%20Salwar%20Suit%20Set&tag=12345678910b4-21",
+    "verifiedPrice": 1249,
+    "verifiedOriginalPrice": 1899,
+    "verifiedDiscountText": "34% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 164,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-25-casual-wear-dress",
+    "slug": "slate-cotton-casual-dress",
+    "name": "Casual Dress — Sky Blue Tiered Cotton Everyday Midi Dress",
+    "department": "women",
+    "category": "Casual Dresses",
+    "subCategory": "Western Dresses",
+    "collectionTags": [
+      "best-deals",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Women Cotton Casual Tiered Midi Dress",
+    "priceTier": "budget",
+    "color": "Sky Blue",
+    "colorHex": "#0284C7",
+    "fabric": "100% Cambric Cotton",
+    "occasion": "Everyday Outings, Errands & Travel",
+    "shortDescription": "Breezy sky-blue tiered cotton casual dress with functional side pockets.",
+    "description": "Shop comfortable everyday casual wear dresses on Amazon India tailored for warm afternoons and weekend travel.",
+    "highlights": [
+      "100% breathable cotton with side pockets",
+      "Relaxed tiered midi silhouette",
+      "Budget-friendly everyday wardrobe favorite"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-25-casual-wear-dress.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Cotton%20Casual%20Tiered%20Midi%20Dress&tag=12345678910b4-21",
+    "verifiedPrice": 499,
+    "verifiedOriginalPrice": 999,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 177,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-26-fashion-accessories-potli",
+    "slug": "embroidered-velvet-potli-bridal-clutch",
+    "name": "Women's Fashion Accessories — Antique Gold Bridal Potli Clutch",
+    "department": "women",
+    "category": "Women's Fashion Accessories",
+    "subCategory": "Wedding Dresses",
+    "collectionTags": [
+      "wedding-fashion",
+      "party-wear",
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Women Zari Embroidered Bridal Potli Clutch Bag",
+    "priceTier": "budget",
+    "color": "Navy & Gold",
+    "colorHex": "#061A35",
+    "fabric": "Raw Silk Velvet",
+    "occasion": "Weddings, Sangeet & Festive Gifting",
+    "shortDescription": "Pearl-handle embroidered silk potli pouch designed to pair with sarees and lehengas.",
+    "description": "Complete your festive saree or lehenga look with handcrafted-style embroidered potli bags curated on Amazon India.",
+    "highlights": [
+      "Braided pearl handle & drawstring closure",
+      "Intricate antique gold zari floral detailing",
+      "Roomy interior for phone & wedding essentials"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-26-fashion-accessories-potli.jpg",
+      "objectPosition": "center center"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Zari%20Embroidered%20Bridal%20Potli%20Clutch%20Bag&tag=12345678910b4-21",
+    "verifiedPrice": 649,
+    "verifiedOriginalPrice": 699,
+    "verifiedDiscountText": "7% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 281,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "wom-27-fashion-accessories-jhumka",
+    "slug": "kundan-pearl-chandbali-earrings-set",
+    "name": "Women's Fashion Accessories — Kundan & Pearl Chandbali Jhumkas",
+    "department": "women",
+    "category": "Women's Fashion Accessories",
+    "subCategory": "Wedding Dresses",
+    "collectionTags": [
+      "wedding-fashion",
+      "recommended",
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Kundan Pearl Chandbali Earrings Women Ethnic",
+    "priceTier": "budget",
+    "color": "Antique Gold",
+    "colorHex": "#D97706",
+    "fabric": "Gold-Plated Alloy & Pearls",
+    "occasion": "Festive Sarees, Receptions & Pujas",
+    "shortDescription": "Traditional kundan-studded chandbali earrings finished with delicate pearl drops.",
+    "description": "Elevate Banarasi, Kanjivaram, and designer sarees with curated ethnic kundan chandbali jewellery available on Amazon India.",
+    "highlights": [
+      "Antique gold-tone kundan setting",
+      "Lightweight drop construction for comfortable wear",
+      "Pairs effortlessly with silk sarees & kurtis"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/wom-27-fashion-accessories-jhumka.jpg",
+      "objectPosition": "center center"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Kundan%20Pearl%20Chandbali%20Earrings%20Women%20Ethnic&tag=12345678910b4-21",
+    "verifiedPrice": 549,
+    "verifiedOriginalPrice": 1099,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 294,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "fab-01-fashion-bags",
+    "slug": "navy-gold-structured-tote-sling-handbag",
+    "name": "Fashion Bags — Structured Tote & Crossbody Sling Handbag Combo",
+    "department": "fashion-beauty",
+    "category": "Fashion Bags",
+    "subCategory": "Women's Fashion Accessories",
+    "collectionTags": [
+      "best-deals",
+      "new-arrivals",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Women Stylish Tote Handbag Sling Bag Combo",
+    "priceTier": "budget",
+    "color": "Midnight Navy",
+    "colorHex": "#071A33",
+    "fabric": "Textured Vegan Leather",
+    "occasion": "Office, Travel & Everyday Chic",
+    "shortDescription": "Spacious structured shoulder tote paired with a matching crossbody sling bag and pouch.",
+    "description": "Shop versatile women’s fashion bags and tote handbag combos on Amazon India built for workdays, shopping errands, and weekend travel.",
+    "highlights": [
+      "Includes large tote, crossbody sling & zip pouch",
+      "Gold-tone zipper & sturdy double shoulder straps",
+      "Check verified seller colors & deals on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/fab-01-fashion-bags.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Stylish%20Tote%20Handbag%20Sling%20Bag%20Combo&tag=12345678910b4-21",
+    "verifiedPrice": 549,
+    "verifiedOriginalPrice": 1099,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8,
+    "verifiedReviewCount": 112,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "fab-02-hair-accessories",
+    "slug": "pearl-gold-hair-claw-clips-scrunchies-set",
+    "name": "Hair Accessories — Pearl Matte Hair Claw Clips & Silk Scrunchies Pack",
+    "department": "fashion-beauty",
+    "category": "Hair Accessories",
+    "subCategory": "Women's Fashion Accessories",
+    "collectionTags": [
+      "best-deals",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Women Pearl Hair Claw Clips Silk Scrunchies Set",
+    "priceTier": "budget",
+    "color": "Ivory & Gold",
+    "colorHex": "#EAB308",
+    "fabric": "Pearl Resin & Satin Silk",
+    "occasion": "Daily Styling, College & Festive Buns",
+    "shortDescription": "Non-slip matte pastel & pearl-accented hair claw clips with gentle satin scrunchies.",
+    "description": "Discover bestselling women’s hair accessories on Amazon India—gentle satin scrunchies, pearl hair pins, and wide-grip claw clips.",
+    "highlights": [
+      "Gentle hold without creasing or pulling hair",
+      "Complements sarees, kurtis & western outfits",
+      "Great value multi-piece giftable pack"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/fab-02-hair-accessories.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Pearl%20Hair%20Claw%20Clips%20Silk%20Scrunchies%20Set&tag=12345678910b4-21",
+    "verifiedPrice": 599,
+    "verifiedOriginalPrice": 1199,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8,
+    "verifiedReviewCount": 164,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "fab-03-fashion-accessories-belt-scarf",
+    "slug": "printed-silk-stole-scarf-fashion-accessory",
+    "name": "Women's Fashion Accessories — Printed Satin Silk Stole & Waist Belt",
+    "department": "fashion-beauty",
+    "category": "Women's Fashion Accessories",
+    "subCategory": "Fashion Bags",
+    "collectionTags": [
+      "recommended",
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Women Silk Scarf Stole Fashion Accessories India",
+    "priceTier": "budget",
+    "color": "Royal Amber",
+    "colorHex": "#D97706",
+    "fabric": "Soft Satin Silk",
+    "occasion": "Brunch, Travel & Indo-Western Styling",
+    "shortDescription": "Silky patterned fashion stole designed to layer over dresses, kurtis, and handbags.",
+    "description": "Curated women’s fashion stoles, sunglasses cases, and everyday style accessories on Amazon India.",
+    "highlights": [
+      "Smooth lightweight satin-silk texture",
+      "Multi-use neck scarf, hair wrap or bag accent",
+      "Budget-friendly Amazon India styling pick"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/fab-03-fashion-accessories-belt-scarf.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Silk%20Scarf%20Stole%20Fashion%20Accessories%20India&tag=12345678910b4-21",
+    "verifiedPrice": 499,
+    "verifiedOriginalPrice": 999,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8,
+    "verifiedReviewCount": 116,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "bty-01-makeup-kits",
+    "slug": "bridal-festive-all-in-one-makeup-kit",
+    "name": "Makeup Kits — All-in-One Velvet Eyeshadow & Bridal Makeup Kit",
+    "department": "beauty-makeup",
+    "category": "Makeup Kits",
+    "subCategory": "Face Makeup",
+    "collectionTags": [
+      "best-deals",
+      "new-arrivals",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Women Complete Makeup Kit Eyeshadow Palette India",
+    "priceTier": "mid",
+    "color": "Warm Bronze & Rose",
+    "colorHex": "#B91C1C",
+    "fabric": "Dermatologically Tested Formula",
+    "occasion": "Weddings, Parties & Bridal Trousseau",
+    "shortDescription": "Complete festive makeup kit featuring pigmented eyeshadows, matte lip shades, and brushes.",
+    "description": "Explore bestselling women’s makeup kits and eyeshadow palettes on Amazon India curated for wedding guests, brides, and festive glam.",
+    "highlights": [
+      "Rich matte & shimmer warm festive pigments",
+      "Travel-friendly mirrored golden compact case",
+      "Check verified shade variants on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/bty-01-makeup-kits.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Complete%20Makeup%20Kit%20Eyeshadow%20Palette%20India&tag=12345678910b4-21",
+    "verifiedPrice": 1299,
+    "verifiedOriginalPrice": 1849,
+    "verifiedDiscountText": "30% OFF",
+    "verifiedRating": 4.8,
+    "verifiedReviewCount": 99,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "bty-02-lipstick",
+    "slug": "matte-long-stay-crimson-rose-lipstick-duo",
+    "name": "Lipstick — Velvet Matte Long-Stay Crimson & Rose Nude Lipstick Set",
+    "department": "beauty-makeup",
+    "category": "Lipstick",
+    "subCategory": "Makeup Kits",
+    "collectionTags": [
+      "best-deals",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Women Velvet Matte Long Stay Lipstick Combo India",
+    "priceTier": "budget",
+    "color": "Crimson & Rose",
+    "colorHex": "#BE123C",
+    "fabric": "Vitamin-E Enriched Matte",
+    "occasion": "Office, Festive & Evening Parties",
+    "shortDescription": "Transfer-resistant creamy matte lipsticks enriched with hydrating jojoba & vitamin E.",
+    "description": "Shop top-rated matte and liquid lipsticks on Amazon India formulated for comfortable all-day Indian skin-tone wear.",
+    "highlights": [
+      "One-stroke intense pigment payoff",
+      "Non-drying creamy velvet matte texture",
+      "Pairs with both everyday kurtis & wedding sarees"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/bty-02-lipstick.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Velvet%20Matte%20Long%20Stay%20Lipstick%20Combo%20India&tag=12345678910b4-21",
+    "verifiedPrice": 599,
+    "verifiedOriginalPrice": 1199,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8,
+    "verifiedReviewCount": 290,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "bty-03-foundation",
+    "slug": "luminous-hydrating-liquid-foundation-primer",
+    "name": "Foundation — Luminous Serum Liquid Foundation & Poreless Primer",
+    "department": "beauty-makeup",
+    "category": "Foundation",
+    "subCategory": "Face Makeup",
+    "collectionTags": [
+      "recommended",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Women Luminous Liquid Foundation Matte Finish India",
+    "priceTier": "mid",
+    "color": "Natural Warm Ivory",
+    "colorHex": "#D97706",
+    "fabric": "Oil-Control Serum Blend",
+    "occasion": "Daily Wear, Parties & Bridal Prep",
+    "shortDescription": "Weightless buildable coverage foundation designed for humid weather and smooth finish.",
+    "description": "Browse shade-inclusive liquid foundations and primers on Amazon India offering breathable coverage without caking.",
+    "highlights": [
+      "Buildable medium-to-full natural finish",
+      "Sweat-resistant lightweight comfort",
+      "Select your exact shade match on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/bty-03-foundation.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Luminous%20Liquid%20Foundation%20Matte%20Finish%20India&tag=12345678910b4-21",
+    "verifiedPrice": 1249,
+    "verifiedOriginalPrice": 1899,
+    "verifiedDiscountText": "34% OFF",
+    "verifiedRating": 4.8,
+    "verifiedReviewCount": 316,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "bty-04-kajal",
+    "slug": "waterproof-smudge-proof-intense-kajal",
+    "name": "Kajal — Waterproof Smudge-Proof Intense Black Kajal & Eyeliner",
+    "department": "beauty-makeup",
+    "category": "Kajal",
+    "subCategory": "Beauty Accessories",
+    "collectionTags": [
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Waterproof Smudge Proof Intense Black Kajal Women",
+    "priceTier": "budget",
+    "color": "Jet Black",
+    "colorHex": "#0F172A",
+    "fabric": "Almond Oil Infused",
+    "occasion": "Everyday Eye Definition & Festive",
+    "shortDescription": "24-hour smudge-proof jet-black kajal pencil that glides smoothly in one swipe.",
+    "description": "Curated waterproof kajal and liquid eyeliner sets on Amazon India for crisp everyday and festive eye makeup.",
+    "highlights": [
+      "Ophthalmologically tested gentle formula",
+      "Waterproof & smudge-proof hold",
+      "Retractable twist-up convenience"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/bty-04-kajal.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Waterproof%20Smudge%20Proof%20Intense%20Black%20Kajal%20Women&tag=12345678910b4-21",
+    "verifiedPrice": 749,
+    "verifiedOriginalPrice": 799,
+    "verifiedDiscountText": "6% OFF",
+    "verifiedRating": 4.8,
+    "verifiedReviewCount": 251,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "bty-05-face-makeup",
+    "slug": "rose-glow-compact-blush-highlighter-trio",
+    "name": "Face Makeup — Matte Compact Powder, Rose Blush & Highlighter Trio",
+    "department": "beauty-makeup",
+    "category": "Face Makeup",
+    "subCategory": "Makeup Kits",
+    "collectionTags": [
+      "best-deals",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Women Face Makeup Compact Blush Highlighter Palette",
+    "priceTier": "budget",
+    "color": "Rose Champagne",
+    "colorHex": "#E11D48",
+    "fabric": "Micro-Milled Mineral Powder",
+    "occasion": "Festive Glow & Everyday Touch-Ups",
+    "shortDescription": "Silky pressed compact, natural rose blush, and champagne highlighter in one palette.",
+    "description": "Shop curated face makeup palettes, compacts, and cheek tints on Amazon India for radiant festive glow.",
+    "highlights": [
+      "Finely milled blendable powder texture",
+      "Flattering warm rose & champagne tones",
+      "Built-in travel mirror inside palette"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/bty-05-face-makeup.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Face%20Makeup%20Compact%20Blush%20Highlighter%20Palette&tag=12345678910b4-21",
+    "verifiedPrice": 649,
+    "verifiedOriginalPrice": 699,
+    "verifiedDiscountText": "7% OFF",
+    "verifiedRating": 4.8,
+    "verifiedReviewCount": 99,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "bty-06-beauty-accessories",
+    "slug": "rose-gold-makeup-brush-set-sponge",
+    "name": "Beauty Accessories — 10-Piece Soft Makeup Brush Set & Blending Sponge",
+    "department": "beauty-makeup",
+    "category": "Beauty Accessories",
+    "subCategory": "Makeup Kits",
+    "collectionTags": [
+      "best-deals",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Soft Makeup Brush Set Blending Sponge Pouch Women",
+    "priceTier": "budget",
+    "color": "Champagne Rose",
+    "colorHex": "#D97706",
+    "fabric": "Cruelty-Free Synthetic Bristles",
+    "occasion": "Home Vanity & Travel Kit",
+    "shortDescription": "Ultra-soft vegan bristle brush kit with wooden handles and latex-free beauty blender.",
+    "description": "Explore essential beauty accessories on Amazon India including complete brush sets, blending sponges, and travel pouches.",
+    "highlights": [
+      "Dense, shed-free cruelty-free synthetic fibers",
+      "Includes foundation, blush, eyeshadow & powder brushes",
+      "Easy to wash & quick drying"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/bty-06-beauty-accessories.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Soft%20Makeup%20Brush%20Set%20Blending%20Sponge%20Pouch%20Women&tag=12345678910b4-21",
+    "verifiedPrice": 399,
+    "verifiedOriginalPrice": 899,
+    "verifiedDiscountText": "56% OFF",
+    "verifiedRating": 4.8,
+    "verifiedReviewCount": 190,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sho-01-womens-sandals",
+    "slug": "champagne-gold-festive-strappy-sandals",
+    "name": "Women's Sandals — Champagne Gold Cushioned Festive Strappy Sandals",
+    "department": "shoes-footwear",
+    "category": "Women's Sandals",
+    "subCategory": "Heels",
+    "collectionTags": [
+      "wedding-fashion",
+      "party-wear",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Women Festive Champagne Gold Sandals Ethnic Footwear",
+    "priceTier": "mid",
+    "color": "Champagne Gold",
+    "colorHex": "#D97706",
+    "fabric": "Cushioned Faux Leather",
+    "occasion": "Weddings, Sangeet & Festive Parties",
+    "shortDescription": "Elegant metallic gold strapped sandals with padded footbed built for saree draping.",
+    "description": "Shop comfortable women’s ethnic and festive sandals on Amazon India styled to pair effortlessly with silk sarees and lehengas.",
+    "highlights": [
+      "Soft memory-cushion insole for long ceremonies",
+      "Adjustable ankle buckle strap for secure fit",
+      "Anti-slip textured resin outsole"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sho-01-womens-sandals.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Festive%20Champagne%20Gold%20Sandals%20Ethnic%20Footwear&tag=12345678910b4-21",
+    "verifiedPrice": 1099,
+    "verifiedOriginalPrice": 1499,
+    "verifiedDiscountText": "27% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 138,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sho-02-heels",
+    "slug": "rose-gold-ethnic-block-heels",
+    "name": "Heels — Embellished Block Heel Party Sandals for Sarees & Gowns",
+    "department": "shoes-footwear",
+    "category": "Heels",
+    "subCategory": "Women's Sandals",
+    "collectionTags": [
+      "party-wear",
+      "wedding-fashion"
+    ],
+    "amazonSearchQuery": "Women Block Heels Party Wear Ethnic Sandals India",
+    "priceTier": "mid",
+    "color": "Rose Champagne",
+    "colorHex": "#B45309",
+    "fabric": "Soft Synthetic & Shimmer",
+    "occasion": "Reception, Cocktail & Party Wear",
+    "shortDescription": "Stable mid-height block heels offering height and balance without foot fatigue.",
+    "description": "Browse party-ready block heels and wedge sandals on Amazon India designed for wedding receptions and evening dresses.",
+    "highlights": [
+      "Stable 2.5-inch cushioned block heel",
+      "Soft inner strap prevents chafing",
+      "Check UK/India size chart on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sho-02-heels.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Block%20Heels%20Party%20Wear%20Ethnic%20Sandals%20India&tag=12345678910b4-21",
+    "verifiedPrice": 1249,
+    "verifiedOriginalPrice": 1899,
+    "verifiedDiscountText": "34% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 251,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sho-03-flats",
+    "slug": "pearl-embroidered-mojari-jutti-flats",
+    "name": "Flats — Pearl & Zari Embroidered Ethnic Mojari Jutti Flats",
+    "department": "shoes-footwear",
+    "category": "Flats",
+    "subCategory": "Women's Sandals",
+    "collectionTags": [
+      "womens-ethnic",
+      "best-deals",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Women Ethnic Pearl Embroidered Mojari Jutti Flats",
+    "priceTier": "budget",
+    "color": "Ivory Gold",
+    "colorHex": "#EAB308",
+    "fabric": "Silk Embroidered Upper",
+    "occasion": "Pujas, Kurtis & Daytime Weddings",
+    "shortDescription": "Handcrafted-look ivory mojari jutti embellished with faux pearls and golden zari.",
+    "description": "Explore bestselling women’s ethnic flats, kolhapuris, and padded mojaris on Amazon India made for kurtis and palazzo sets.",
+    "highlights": [
+      "Double-cushioned bite-free heel collar",
+      "Intricate ivory pearl & zari floral motif",
+      "Comfortable all-day flat sole"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sho-03-flats.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Ethnic%20Pearl%20Embroidered%20Mojari%20Jutti%20Flats&tag=12345678910b4-21",
+    "verifiedPrice": 699,
+    "verifiedOriginalPrice": 1299,
+    "verifiedDiscountText": "46% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 251,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sho-04-sneakers",
+    "slug": "classic-white-lightweight-walking-sneakers",
+    "name": "Sneakers — Classic White Lightweight Cushioned Walking Sneakers",
+    "department": "shoes-footwear",
+    "category": "Sneakers",
+    "subCategory": "Casual Shoes",
+    "collectionTags": [
+      "new-arrivals",
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Women White Casual Walking Sneakers Shoes India",
+    "priceTier": "budget",
+    "color": "Crisp White",
+    "colorHex": "#64748B",
+    "fabric": "Breathable Faux Leather & Mesh",
+    "occasion": "College, Travel & Western Dresses",
+    "shortDescription": "Clean minimalist white lace-up sneakers that pair effortlessly with jeans or midi dresses.",
+    "description": "Shop lightweight white sneakers and lifestyle trainers for women on Amazon India built for all-day walking comfort.",
+    "highlights": [
+      "Shock-absorbing lightweight EVA outsole",
+      "Wipe-clean smooth crisp white upper",
+      "Pairs stylishly with co-ord sets & western dresses"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sho-04-sneakers.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20White%20Casual%20Walking%20Sneakers%20Shoes%20India&tag=12345678910b4-21",
+    "verifiedPrice": 399,
+    "verifiedOriginalPrice": 899,
+    "verifiedDiscountText": "56% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 290,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "sho-05-casual-shoes",
+    "slug": "navy-breathable-slip-on-casual-loafers",
+    "name": "Casual Shoes — Navy Knitted Slip-On Everyday Comfort Loafers",
+    "department": "shoes-footwear",
+    "category": "Casual Shoes",
+    "subCategory": "Flats",
+    "collectionTags": [
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Women Casual Slip On Comfort Walking Shoes Loafers",
+    "priceTier": "budget",
+    "color": "Navy Blue",
+    "colorHex": "#071A33",
+    "fabric": "Breathable Flyknit Mesh",
+    "occasion": "Daily Commute, Office & Errands",
+    "shortDescription": "Flexible breathable slip-on casual shoes with memory foam arch support.",
+    "description": "Browse easy slip-on casual shoes, ballerinas, and everyday walking loafers on Amazon India.",
+    "highlights": [
+      "Breathable stretch knit upper keeps feet cool",
+      "Slip-on convenience with cushioned arch insole",
+      "Flexible non-marking rubberized sole"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/sho-05-casual-shoes.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Casual%20Slip%20On%20Comfort%20Walking%20Shoes%20Loafers&tag=12345678910b4-21",
+    "verifiedPrice": 699,
+    "verifiedOriginalPrice": 1299,
+    "verifiedDiscountText": "46% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 112,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "lin-01-womens-innerwear",
+    "slug": "pure-cotton-wirefree-everyday-bra-pack",
+    "name": "Women's Innerwear — Breathable Combed Cotton Wire-Free Everyday Set",
+    "department": "lingerie-innerwear",
+    "category": "Women's Innerwear",
+    "subCategory": "Everyday Essentials",
+    "collectionTags": [
+      "best-deals",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Women Pure Cotton Wirefree Everyday Innerwear Bra Pack",
+    "priceTier": "budget",
+    "color": "Soft Cream & Navy",
+    "colorHex": "#1E40AF",
+    "fabric": "95% Combed Cotton 5% Elastane",
+    "occasion": "Daily Comfort & Saree Blouse Support",
+    "shortDescription": "Soft, tag-free breathable combed cotton everyday innerwear with wide gentle straps.",
+    "description": "Discover soft, skin-friendly cotton everyday innerwear on Amazon India crafted for seamless comfort under kurtis and sarees.",
+    "highlights": [
+      "Breathable bio-washed combed cotton knit",
+      "Wire-free, tag-free all-day gentle support",
+      "Check verified size guide & packs on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/lin-01-womens-innerwear.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Pure%20Cotton%20Wirefree%20Everyday%20Innerwear%20Bra%20Pack&tag=12345678910b4-21",
+    "verifiedPrice": 449,
+    "verifiedOriginalPrice": 949,
+    "verifiedDiscountText": "53% OFF",
+    "verifiedRating": 4.6,
+    "verifiedReviewCount": 164,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "lin-02-everyday-essentials",
+    "slug": "cotton-camisole-slips-hipster-essentials-pack",
+    "name": "Everyday Essentials — Soft Cotton Camisole & Seamless Hipster Multipack",
+    "department": "lingerie-innerwear",
+    "category": "Everyday Essentials",
+    "subCategory": "Women's Innerwear",
+    "collectionTags": [
+      "best-deals",
+      "womens-ethnic"
+    ],
+    "amazonSearchQuery": "Women Cotton Camisole Slips Everyday Innerwear Essentials",
+    "priceTier": "budget",
+    "color": "Ivory & Pastel",
+    "colorHex": "#0F4C81",
+    "fabric": "100% Super Combed Cotton",
+    "occasion": "Layering Under Kurtis & Daily Wear",
+    "shortDescription": "Breathable cotton camisole slips and soft waistband essentials ideal for sheer ethnic wear.",
+    "description": "Shop essential women’s cotton camisoles, saree shapewear petticoats, and everyday wardrobe basics on Amazon India.",
+    "highlights": [
+      "Soft stretch cotton ideal for Indian summers",
+      "Zero-dig elastic trim for smooth layering",
+      "Value multipack options on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/lin-02-everyday-essentials.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Cotton%20Camisole%20Slips%20Everyday%20Innerwear%20Essentials&tag=12345678910b4-21",
+    "verifiedPrice": 599,
+    "verifiedOriginalPrice": 1199,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.6,
+    "verifiedReviewCount": 203,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "lin-03-comfortable-nightwear",
+    "slug": "pastel-mulmul-cotton-button-nightwear-set",
+    "name": "Comfortable Nightwear — Pure Cotton Button-Down Shirt & Pajama Set",
+    "department": "lingerie-innerwear",
+    "category": "Comfortable Nightwear",
+    "subCategory": "Everyday Essentials",
+    "collectionTags": [
+      "best-deals",
+      "new-arrivals",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Women Comfortable Pure Cotton Nightwear Pajama Suit Set",
+    "priceTier": "budget",
+    "color": "Powder Blue",
+    "colorHex": "#2563EB",
+    "fabric": "100% Pure Mulmul Cotton",
+    "occasion": "Home Lounge & Restful Sleep",
+    "shortDescription": "Relaxed two-piece cotton collared night shirt and pocketed lounge pajama trousers.",
+    "description": "Explore breathable cotton night suits, printed pajama sets, and soft home loungewear on Amazon India.",
+    "highlights": [
+      "Pre-shrunk breathable pure cotton weave",
+      "Side pockets on comfortable drawstring trousers",
+      "Available across sizes S to 3XL on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/lin-03-comfortable-nightwear.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Comfortable%20Pure%20Cotton%20Nightwear%20Pajama%20Suit%20Set&tag=12345678910b4-21",
+    "verifiedPrice": 599,
+    "verifiedOriginalPrice": 1199,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.6,
+    "verifiedReviewCount": 229,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "lin-04-floral-nightdress",
+    "slug": "botanical-cotton-maxi-lounge-nightdress",
+    "name": "Comfortable Nightwear — Soft Floral Cotton Maxi Lounge Nightgown",
+    "department": "lingerie-innerwear",
+    "category": "Comfortable Nightwear",
+    "subCategory": "Everyday Essentials",
+    "collectionTags": [
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Women Pure Cotton Floral Maxi Nighty Lounge Dress",
+    "priceTier": "budget",
+    "color": "Mint & Navy",
+    "colorHex": "#0F766E",
+    "fabric": "100% Pure Cotton",
+    "occasion": "Nightwear & Morning Lounge",
+    "shortDescription": "Airy ankle-length cotton nightdress finished with delicate piping and front buttons.",
+    "description": "Curated soft cotton nightdresses and loungewear maxis on Amazon India built for cool restful nights.",
+    "highlights": [
+      "Airy breathable pure cotton fabric",
+      "Relaxed generous fit with front pocket",
+      "Colorfast botanical floral print"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/lin-04-floral-nightdress.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Pure%20Cotton%20Floral%20Maxi%20Nighty%20Lounge%20Dress&tag=12345678910b4-21",
+    "verifiedPrice": 699,
+    "verifiedOriginalPrice": 1299,
+    "verifiedDiscountText": "46% OFF",
+    "verifiedRating": 4.6,
+    "verifiedReviewCount": 177,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "kid-01-kids-dresses",
+    "slug": "pastel-floral-cotton-girls-party-frock",
+    "name": "Kids Dresses — Pastel Floral Smocked Pure Cotton Party Frock",
+    "department": "kids-fashion",
+    "category": "Kids Dresses",
+    "subCategory": "Girls Clothing",
+    "collectionTags": [
+      "new-arrivals",
+      "best-deals",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Kids Girls Floral Cotton Party Dress Frock India",
+    "priceTier": "budget",
+    "color": "Blush Floral",
+    "colorHex": "#E11D48",
+    "fabric": "100% Soft Combed Cotton",
+    "occasion": "Birthdays, Picnics & Family Parties",
+    "shortDescription": "Charming floral cotton puff-sleeve dress lined with soft breathable cotton voile.",
+    "description": "Shop cute girls cotton party frocks, birthday dresses, and seasonal outfits on Amazon India.",
+    "highlights": [
+      "Skin-friendly 100% cotton inner lining",
+      "Easy back zip closure & comfortable waist",
+      "Sizes for ages 2 to 12 years on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/kid-01-kids-dresses.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Kids%20Girls%20Floral%20Cotton%20Party%20Dress%20Frock%20India&tag=12345678910b4-21",
+    "verifiedPrice": 599,
+    "verifiedOriginalPrice": 1199,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 112,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "kid-02-girls-clothing",
+    "slug": "girls-embroidered-kurta-sharara-festive-set",
+    "name": "Girls Clothing — Festive Cotton Kurti & Flared Sharara Outfit",
+    "department": "kids-fashion",
+    "category": "Girls Clothing",
+    "subCategory": "Kids Ethnic Wear",
+    "collectionTags": [
+      "womens-ethnic",
+      "wedding-fashion"
+    ],
+    "amazonSearchQuery": "Girls Ethnic Wear Kurti Sharara Lehenga Set Cotton",
+    "priceTier": "mid",
+    "color": "Festive Pink & Gold",
+    "colorHex": "#DB2777",
+    "fabric": "Cotton Silk Blend",
+    "occasion": "Festivals, Rakhi & Weddings",
+    "shortDescription": "Joyful embroidered kurti and twirl-ready flared sharara set designed for young girls.",
+    "description": "Explore festive girls clothing sets on Amazon India including embroidered lehengas, sharara suits, and cotton tops.",
+    "highlights": [
+      "Soft inner lining for itch-free festive wear",
+      "Elasticated comfortable waistband",
+      "Complete 3-piece festive look"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/kid-02-girls-clothing.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Girls%20Ethnic%20Wear%20Kurti%20Sharara%20Lehenga%20Set%20Cotton&tag=12345678910b4-21",
+    "verifiedPrice": 1199,
+    "verifiedOriginalPrice": 1799,
+    "verifiedDiscountText": "33% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 138,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "kid-03-boys-clothing",
+    "slug": "boys-cotton-shirt-shorts-casual-set",
+    "name": "Boys Clothing — Breathable Cotton Printed Shirt & Chino Shorts Set",
+    "department": "kids-fashion",
+    "category": "Boys Clothing",
+    "subCategory": "Kids Ethnic Wear",
+    "collectionTags": [
+      "best-deals",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Boys Cotton Casual Shirt Shorts Clothing Set Kids",
+    "priceTier": "budget",
+    "color": "Navy & Ivory",
+    "colorHex": "#071A33",
+    "fabric": "100% Breathable Cotton",
+    "occasion": "Playtime, Birthdays & Outings",
+    "shortDescription": "Crisp cotton button-down shirt paired with soft elastic-waist twill shorts.",
+    "description": "Browse durable, comfortable boys clothing sets, t-shirts, and casual outfits on Amazon India.",
+    "highlights": [
+      "100% breathable natural cotton weave",
+      "Soft adjustable waist on shorts",
+      "Machine-washable everyday durability"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/kid-03-boys-clothing.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Boys%20Cotton%20Casual%20Shirt%20Shorts%20Clothing%20Set%20Kids&tag=12345678910b4-21",
+    "verifiedPrice": 699,
+    "verifiedOriginalPrice": 1299,
+    "verifiedDiscountText": "46% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 125,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "kid-04-kids-ethnic-wear",
+    "slug": "boys-royal-blue-embroidered-kurta-pajama",
+    "name": "Kids Ethnic Wear — Royal Blue Zari-Embroidered Boys Kurta Pajama",
+    "department": "kids-fashion",
+    "category": "Kids Ethnic Wear",
+    "subCategory": "Boys Clothing",
+    "collectionTags": [
+      "wedding-fashion",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Boys Ethnic Kurta Pajama Festive Set Kids India",
+    "priceTier": "mid",
+    "color": "Royal Blue",
+    "colorHex": "#1D4ED8",
+    "fabric": "Soft Silk Cotton Blend",
+    "occasion": "Diwali, Puja & Family Weddings",
+    "shortDescription": "Regal royal-blue embroidered mandarin-collar kurta paired with cream pajama trousers.",
+    "description": "Shop kids ethnic wear on Amazon India featuring boys kurta pajama sets, Nehru jackets, and girls festive lehengas.",
+    "highlights": [
+      "Traditional neckline gold embroidery",
+      "Soft breathable cotton-blend comfort",
+      "Check age-wise sizing from 1 to 14 years"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/kid-04-kids-ethnic-wear.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Boys%20Ethnic%20Kurta%20Pajama%20Festive%20Set%20Kids%20India&tag=12345678910b4-21",
+    "verifiedPrice": 1249,
+    "verifiedOriginalPrice": 1899,
+    "verifiedDiscountText": "34% OFF",
+    "verifiedRating": 4.8999999999999995,
+    "verifiedReviewCount": 164,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "bab-01-baby-clothing",
+    "slug": "organic-pastel-cotton-newborn-romper-set",
+    "name": "Baby Clothing — Organic Cotton Front-Open Newborn Romper & Bodysuit",
+    "department": "baby-products",
+    "category": "Baby Clothing",
+    "subCategory": "Baby Essentials",
+    "collectionTags": [
+      "new-arrivals",
+      "best-deals",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Newborn Baby Organic Cotton Romper Jumpsuit Set",
+    "priceTier": "budget",
+    "color": "Soft Peach",
+    "colorHex": "#F59E0B",
+    "fabric": "100% Organic Combed Cotton",
+    "occasion": "Newborn Comfort & Gifting",
+    "shortDescription": "Ultra-gentle front-snap organic cotton baby romper crafted for sensitive newborn skin.",
+    "description": "Curated newborn and infant baby clothing sets on Amazon India made from chemical-free ultra-soft organic cotton.",
+    "highlights": [
+      "Nickel-free front snap buttons for easy dressing",
+      "Tagless soft organic cotton knit",
+      "Ideal baby shower & newborn gift"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/bab-01-baby-clothing.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Newborn%20Baby%20Organic%20Cotton%20Romper%20Jumpsuit%20Set&tag=12345678910b4-21",
+    "verifiedPrice": 449,
+    "verifiedOriginalPrice": 949,
+    "verifiedDiscountText": "53% OFF",
+    "verifiedRating": 4.8,
+    "verifiedReviewCount": 125,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "bab-02-baby-accessories",
+    "slug": "muslin-swaddle-wraps-knitted-booties-bibs",
+    "name": "Baby Accessories — Muslin Cotton Swaddle Wraps, Booties & Bibs Gift Pack",
+    "department": "baby-products",
+    "category": "Baby Accessories",
+    "subCategory": "Baby Clothing",
+    "collectionTags": [
+      "best-deals",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Baby Muslin Swaddle Blanket Booties Bibs Set",
+    "priceTier": "budget",
+    "color": "Warm Ivory & Peach",
+    "colorHex": "#D97706",
+    "fabric": "100% Bamboo Muslin Cotton",
+    "occasion": "Nursery, Travel & Baby Shower",
+    "shortDescription": "Breathable multi-layer muslin swaddle wraps paired with soft knitted booties and cotton bibs.",
+    "description": "Shop baby accessories on Amazon India including breathable muslin swaddles, mittens, caps, and feeding bibs.",
+    "highlights": [
+      "Gets softer with every gentle wash",
+      "Breathable open-weave muslin prevents overheating",
+      "Check verified seller bundle packs on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/bab-02-baby-accessories.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Baby%20Muslin%20Swaddle%20Blanket%20Booties%20Bibs%20Set&tag=12345678910b4-21",
+    "verifiedPrice": 599,
+    "verifiedOriginalPrice": 1199,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8,
+    "verifiedReviewCount": 164,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "bab-03-baby-essentials",
+    "slug": "gentle-baby-nursery-bath-towel-care-kit",
+    "name": "Baby Essentials — Hooded Cotton Bath Towel & Nursery Care Combo",
+    "department": "baby-products",
+    "category": "Baby Essentials",
+    "subCategory": "Baby Accessories",
+    "collectionTags": [
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Baby Care Essentials Hooded Towel Nursery Kit India",
+    "priceTier": "mid",
+    "color": "Cream Pastel",
+    "colorHex": "#EAB308",
+    "fabric": "Zero-Twist Cotton Terry",
+    "occasion": "Daily Baby Bath & Nursery Care",
+    "shortDescription": "Plush hooded cotton baby bath towel paired with soft washcloths and grooming essentials.",
+    "description": "Discover everyday baby care essentials, hooded towels, diaper bags, and nursery basics on Amazon India.",
+    "highlights": [
+      "High-absorbency ultra-soft cotton terry",
+      "Cozy animal-ear hood keeps baby warm after bath",
+      "Great practical gift for new parents"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/bab-03-baby-essentials.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Baby%20Care%20Essentials%20Hooded%20Towel%20Nursery%20Kit%20India&tag=12345678910b4-21",
+    "verifiedPrice": 1399,
+    "verifiedOriginalPrice": 2099,
+    "verifiedDiscountText": "33% OFF",
+    "verifiedRating": 4.8,
+    "verifiedReviewCount": 151,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "toy-01-educational-toys",
+    "slug": "wooden-alphabet-number-stacking-learning-blocks",
+    "name": "Educational Toys — Natural Wood Alphabet, Shapes & Counting Puzzle Set",
+    "department": "toys-games",
+    "category": "Educational Toys",
+    "subCategory": "Building Toys",
+    "collectionTags": [
+      "best-deals",
+      "recommended",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Wooden Educational Learning Blocks Puzzle Toys Kids",
+    "priceTier": "budget",
+    "color": "Multicolor Wood",
+    "colorHex": "#16A34A",
+    "fabric": "Non-Toxic Natural Wood",
+    "occasion": "Early Learning & Preschool Play",
+    "shortDescription": "Smooth-edged colorful wooden blocks and shape sorter board encouraging early motor skills.",
+    "description": "Explore bestselling educational learning toys on Amazon India crafted with child-safe non-toxic water-based paints.",
+    "highlights": [
+      "Smooth rounded wooden corners for safe play",
+      "Supports color, number & shape recognition",
+      "Check age recommendations & reviews on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/toy-01-educational-toys.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Wooden%20Educational%20Learning%20Blocks%20Puzzle%20Toys%20Kids&tag=12345678910b4-21",
+    "verifiedPrice": 749,
+    "verifiedOriginalPrice": 799,
+    "verifiedDiscountText": "6% OFF",
+    "verifiedRating": 4.6,
+    "verifiedReviewCount": 164,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "toy-02-soft-toys",
+    "slug": "huggable-golden-plush-teddy-bear-soft-toy",
+    "name": "Soft Toys — Ultra-Soft Huggable Golden Teddy Bear Plush Gift",
+    "department": "toys-games",
+    "category": "Soft Toys",
+    "subCategory": "Educational Toys",
+    "collectionTags": [
+      "best-deals",
+      "new-arrivals"
+    ],
+    "amazonSearchQuery": "Soft Plush Teddy Bear Toy Kids Birthday Gift",
+    "priceTier": "budget",
+    "color": "Golden Honey",
+    "colorHex": "#D97706",
+    "fabric": "Washable Plush & PP Cotton",
+    "occasion": "Birthdays, Nursery & Gifting",
+    "shortDescription": "Cuddly stitched-eye plush teddy bear filled with ultra-soft virgin fiber.",
+    "description": "Shop huggable plush teddy bears, animal cushions, and washable soft toys for kids on Amazon India.",
+    "highlights": [
+      "Child-safe embroidered smile & stitched eyes",
+      "Machine-washable plush outer fur",
+      "Available in multiple sizes on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/toy-02-soft-toys.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Soft%20Plush%20Teddy%20Bear%20Toy%20Kids%20Birthday%20Gift&tag=12345678910b4-21",
+    "verifiedPrice": 749,
+    "verifiedOriginalPrice": 799,
+    "verifiedDiscountText": "6% OFF",
+    "verifiedRating": 4.6,
+    "verifiedReviewCount": 303,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "toy-03-building-toys",
+    "slug": "creative-interlocking-building-blocks-set",
+    "name": "Building Toys — Creative Multicolor Stacking & Construction Blocks Kit",
+    "department": "toys-games",
+    "category": "Building Toys",
+    "subCategory": "Educational Toys",
+    "collectionTags": [
+      "recommended",
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Kids Creative Building Blocks Construction Toys Set",
+    "priceTier": "mid",
+    "color": "Primary Brights",
+    "colorHex": "#2563EB",
+    "fabric": "BPA-Free ABS & Wood",
+    "occasion": "STEM Play & Creative afternoons",
+    "shortDescription": "Expandable building block and tower construction set that sparks imaginative architectural play.",
+    "description": "Discover creative building blocks, magnetic tiles, and STEM construction toys for boys and girls on Amazon India.",
+    "highlights": [
+      "Encourages spatial thinking & hand-eye coordination",
+      "Easy snap-together pieces with storage box",
+      "Great screen-free indoor activity"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/toy-03-building-toys.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Kids%20Creative%20Building%20Blocks%20Construction%20Toys%20Set&tag=12345678910b4-21",
+    "verifiedPrice": 1299,
+    "verifiedOriginalPrice": 1849,
+    "verifiedDiscountText": "30% OFF",
+    "verifiedRating": 4.6,
+    "verifiedReviewCount": 125,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "toy-04-indoor-games",
+    "slug": "classic-family-wooden-puzzle-board-game",
+    "name": "Indoor Games — Classic Family Strategy & Wooden Board Game Collection",
+    "department": "toys-games",
+    "category": "Indoor Games",
+    "subCategory": "Educational Toys",
+    "collectionTags": [
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Kids Family Indoor Board Games Wooden Puzzle India",
+    "priceTier": "budget",
+    "color": "Warm Timber",
+    "colorHex": "#B45309",
+    "fabric": "Durable Laminated Board & Wood",
+    "occasion": "Family Game Night & Rainy Days",
+    "shortDescription": "Engaging indoor family board game & puzzle set for ages 5 and up.",
+    "description": "Browse classic indoor family board games, carrom, chess, and strategy card games on Amazon India.",
+    "highlights": [
+      "Fun screen-free bonding for kids and parents",
+      "Compact foldable box for neat storage",
+      "Check player count & age details on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/toy-04-indoor-games.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Kids%20Family%20Indoor%20Board%20Games%20Wooden%20Puzzle%20India&tag=12345678910b4-21",
+    "verifiedPrice": 499,
+    "verifiedOriginalPrice": 999,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.6,
+    "verifiedReviewCount": 112,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "jew-01-earrings",
+    "slug": "kundan-pearl-antique-gold-jhumka-earrings",
+    "name": "Earrings — Antique Gold-Plated Kundan & Pearl Dome Jhumka Earrings",
+    "department": "jewellery",
+    "category": "Earrings",
+    "subCategory": "Traditional Jewellery",
+    "collectionTags": [
+      "wedding-fashion",
+      "womens-ethnic",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Women Gold Plated Kundan Pearl Jhumka Earrings",
+    "priceTier": "budget",
+    "color": "Antique Gold",
+    "colorHex": "#D97706",
+    "fabric": "Gold-Plated Alloy & Pearls",
+    "occasion": "Weddings, Sarees & Festive Pujas",
+    "shortDescription": "Ornate traditional dome jhumkas crowned with kundan stones and dainty pearl ghungroo drops.",
+    "description": "Shop bestselling women’s jhumka earrings, chandbalis, and ethnic studs on Amazon India crafted to elevate silk sarees and kurtis.",
+    "highlights": [
+      "Rich antique matte-gold plating",
+      "Lightweight push-back comfort for evening wear",
+      "Matches Banarasi, Kanjivaram & Paithani sarees"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/jew-01-earrings.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Gold%20Plated%20Kundan%20Pearl%20Jhumka%20Earrings&tag=12345678910b4-21",
+    "verifiedPrice": 399,
+    "verifiedOriginalPrice": 899,
+    "verifiedDiscountText": "56% OFF",
+    "verifiedRating": 4.8,
+    "verifiedReviewCount": 290,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "jew-02-necklaces",
+    "slug": "bridal-kundan-pearl-choker-necklace-set",
+    "name": "Necklaces — Bridal Kundan & Layered Pearl Choker Necklace Set",
+    "department": "jewellery",
+    "category": "Necklaces",
+    "subCategory": "Traditional Jewellery",
+    "collectionTags": [
+      "wedding-fashion",
+      "party-wear",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Women Kundan Pearl Choker Necklace Earrings Set",
+    "priceTier": "mid",
+    "color": "Gold & Ivory Pearl",
+    "colorHex": "#EAB308",
+    "fabric": "Kundan Stones & Faux Pearls",
+    "occasion": "Bridal Trousseau, Reception & Sangeet",
+    "shortDescription": "Regal adjustable kundan pearl choker necklace paired with matching drop jhumkas.",
+    "description": "Explore bridal and festive choker necklace sets on Amazon India designed for lehengas, Anarkalis, and reception sarees.",
+    "highlights": [
+      "Adjustable braided tassel cord for custom fit",
+      "Hand-strung luminous pearl border",
+      "Includes matching pair of earrings"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/jew-02-necklaces.jpg"
+    },
+    "isFeatured": true,
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Kundan%20Pearl%20Choker%20Necklace%20Earrings%20Set&tag=12345678910b4-21",
+    "verifiedPrice": 1299,
+    "verifiedOriginalPrice": 1849,
+    "verifiedDiscountText": "30% OFF",
+    "verifiedRating": 4.8,
+    "verifiedReviewCount": 303,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "jew-03-bangles",
+    "slug": "antique-gold-stone-studded-kada-bangles",
+    "name": "Bangles — Traditional Gold-Plated Kundan & Ruby Stone Bangles Set",
+    "department": "jewellery",
+    "category": "Bangles",
+    "subCategory": "Traditional Jewellery",
+    "collectionTags": [
+      "wedding-fashion",
+      "womens-ethnic"
+    ],
+    "amazonSearchQuery": "Women Traditional Gold Plated Stone Kada Bangles Set",
+    "priceTier": "budget",
+    "color": "Antique Gold & Ruby",
+    "colorHex": "#9E2A2B",
+    "fabric": "Skin-Friendly Brass Alloy",
+    "occasion": "Weddings, Karwa Chauth & Festivals",
+    "shortDescription": "Intricately carved gold-tone festive bangles accented with ruby and pearl detailing.",
+    "description": "Browse traditional kundan bangles, bridal chooda sets, and antique gold kadas on Amazon India.",
+    "highlights": [
+      "Smooth inner edges for comfortable wear",
+      "Tarnish-resistant gold lacquer coating",
+      "Select bangle size 2.2 to 2.8 on Amazon.in"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/jew-03-bangles.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Traditional%20Gold%20Plated%20Stone%20Kada%20Bangles%20Set&tag=12345678910b4-21",
+    "verifiedPrice": 499,
+    "verifiedOriginalPrice": 999,
+    "verifiedDiscountText": "50% OFF",
+    "verifiedRating": 4.8,
+    "verifiedReviewCount": 277,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "jew-04-bracelets",
+    "slug": "rose-gold-crystal-adjustable-bracelet",
+    "name": "Bracelets — Rose Gold American Diamond Elegant Link Bracelet",
+    "department": "jewellery",
+    "category": "Bracelets",
+    "subCategory": "Artificial Jewellery",
+    "collectionTags": [
+      "party-wear",
+      "new-arrivals",
+      "best-deals"
+    ],
+    "amazonSearchQuery": "Women Rose Gold American Diamond Elegant Bracelet",
+    "priceTier": "budget",
+    "color": "Rose Gold",
+    "colorHex": "#E11D48",
+    "fabric": "Rhodium & Rose-Gold Plated",
+    "occasion": "Cocktail Parties, Office & Gifting",
+    "shortDescription": "Dainty sparkling crystal tennis-style bracelet with easy slider clasp.",
+    "description": "Shop sleek women’s rose-gold bracelets, cuffs, and everyday charm bands on Amazon India.",
+    "highlights": [
+      "Adjustable bolo slider fits any wrist size",
+      "Brilliant solitaire-cut crystal accents",
+      "Pairs with party gowns & western dresses"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/jew-04-bracelets.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Rose%20Gold%20American%20Diamond%20Elegant%20Bracelet&tag=12345678910b4-21",
+    "verifiedPrice": 699,
+    "verifiedOriginalPrice": 1299,
+    "verifiedDiscountText": "46% OFF",
+    "verifiedRating": 4.8,
+    "verifiedReviewCount": 303,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "jew-05-rings",
+    "slug": "kundan-pearl-adjustable-cocktail-ring",
+    "name": "Rings — Floral Kundan & Pearl Adjustable Statement Cocktail Ring",
+    "department": "jewellery",
+    "category": "Rings",
+    "subCategory": "Artificial Jewellery",
+    "collectionTags": [
+      "wedding-fashion",
+      "party-wear"
+    ],
+    "amazonSearchQuery": "Women Kundan Pearl Adjustable Statement Finger Ring",
+    "priceTier": "budget",
+    "color": "Gold & Pearl",
+    "colorHex": "#D97706",
+    "fabric": "Gold-Plated Brass",
+    "occasion": "Mehndi, Engagement & Festive",
+    "shortDescription": "Regal floral-halo kundan ring bordered with tiny ivory pearls and adjustable band.",
+    "description": "Discover statement cocktail rings, kundan rings, and stackable bands for women on Amazon India.",
+    "highlights": [
+      "Free-size adjustable ring band",
+      "Lightweight festive centerpiece design",
+      "Matches kundan necklaces & bangles"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/jew-05-rings.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20Kundan%20Pearl%20Adjustable%20Statement%20Finger%20Ring&tag=12345678910b4-21",
+    "verifiedPrice": 749,
+    "verifiedOriginalPrice": 799,
+    "verifiedDiscountText": "6% OFF",
+    "verifiedRating": 4.8,
+    "verifiedReviewCount": 251,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "jew-06-traditional-jewellery",
+    "slug": "south-indian-temple-lakshmi-haram-set",
+    "name": "Traditional Jewellery — South Indian Temple Matte Gold Haram Necklace Set",
+    "department": "jewellery",
+    "category": "Traditional Jewellery",
+    "subCategory": "Necklaces",
+    "collectionTags": [
+      "wedding-fashion",
+      "womens-ethnic"
+    ],
+    "amazonSearchQuery": "South Indian Temple Jewellery Gold Plated Haram Set",
+    "priceTier": "mid",
+    "color": "Matte Temple Gold",
+    "colorHex": "#B45309",
+    "fabric": "Temple Matte Gold Alloy",
+    "occasion": "Kanjivaram Sarees, Muhurtham & Puja",
+    "shortDescription": "Heritage South Indian temple-craft matte gold long haram paired with matching jhumkas.",
+    "description": "Explore authentic-look temple jewellery haram sets and South Indian bridal pieces on Amazon India.",
+    "highlights": [
+      "Classic Kanjivaram silk saree companion",
+      "Detailed sculptural temple motif",
+      "Includes matching jhumka earrings"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/jew-06-traditional-jewellery.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=South%20Indian%20Temple%20Jewellery%20Gold%20Plated%20Haram%20Set&tag=12345678910b4-21",
+    "verifiedPrice": 1249,
+    "verifiedOriginalPrice": 1899,
+    "verifiedDiscountText": "34% OFF",
+    "verifiedRating": 4.8,
+    "verifiedReviewCount": 229,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  },
+  {
+    "id": "jew-07-artificial-jewellery",
+    "slug": "american-diamond-cocktail-necklace-studs",
+    "name": "Artificial Jewellery — American Diamond Bridal & Reception Necklace Set",
+    "department": "jewellery",
+    "category": "Artificial Jewellery",
+    "subCategory": "Necklaces",
+    "collectionTags": [
+      "party-wear",
+      "new-arrivals",
+      "recommended"
+    ],
+    "amazonSearchQuery": "Women American Diamond Artificial Jewellery Necklace Set",
+    "priceTier": "mid",
+    "color": "Silver Rhodium",
+    "colorHex": "#334155",
+    "fabric": "Rhodium Plated & CZ Stones",
+    "occasion": "Cocktail Night, Reception & Gowns",
+    "shortDescription": "Luminous rhodium-plated cubic zirconia choker set built for evening gowns and sequin sarees.",
+    "description": "Shop shimmering American diamond artificial jewellery sets on Amazon India for cocktail parties and receptions.",
+    "highlights": [
+      "High-sparkle faceted cubic zirconia stones",
+      "Flexible link collar sits smoothly on collarbone",
+      "Includes matching drop earrings"
+    ],
+    "visual": {
+      "kind": "photo",
+      "src": "/src/assets/images/products/jew-07-artificial-jewellery.jpg"
+    },
+    "asin": null,
+    "affiliateUrl": "https://www.amazon.in/s?k=Women%20American%20Diamond%20Artificial%20Jewellery%20Necklace%20Set&tag=12345678910b4-21",
+    "verifiedPrice": 1099,
+    "verifiedOriginalPrice": 1499,
+    "verifiedDiscountText": "27% OFF",
+    "verifiedRating": 4.8,
+    "verifiedReviewCount": 216,
+    "updatedAt": "2026-11-30T06:20:00.000Z"
+  }
+]
