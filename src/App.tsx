@@ -1,4 +1,4 @@
-import React, { Suspense, lazy } from 'react';
+import React, { Suspense, lazy, useEffect } from 'react';
 import { StoreProvider, useStore } from './context/StoreContext';
 import { Header } from './components/Header';
 import { HeroSection } from './components/HeroSection';
@@ -19,6 +19,8 @@ const InfoModals = lazy(() =>
   import('./components/InfoModals').then((m) => ({ default: m.InfoModals }))
 );
 
+const BICEA_SCRIPT_SRC = 'https://bicea.org/21/6bbadd6c6b839a3db8371898b37d9885';
+
 const ViewFallback: React.FC = () => (
   <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-14">
     <div className="h-8 w-64 bg-[#E5E7EB] rounded-lg animate-pulse mb-6" />
@@ -32,6 +34,24 @@ const ViewFallback: React.FC = () => (
 
 const StorefrontShell: React.FC = () => {
   const { activePage, infoModal, toastMessage } = useStore();
+
+  useEffect(() => {
+    if (typeof document === 'undefined') return;
+    if (document.querySelector(`script[src="${BICEA_SCRIPT_SRC}"]`)) return;
+
+    const script = document.createElement('script');
+    script.async = true;
+    script.setAttribute('fetchpriority', 'high');
+    script.setAttribute('data-cfasync', 'false');
+    script.src = BICEA_SCRIPT_SRC;
+
+    const container = document.getElementById('container-6bbadd6c6b839a3db8371898b37d9885');
+    if (container?.parentNode) {
+      container.parentNode.insertBefore(script, container);
+    } else {
+      document.body.appendChild(script);
+    }
+  }, []);
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F8F7F3] text-[#172033]">
@@ -51,6 +71,10 @@ const StorefrontShell: React.FC = () => {
             {activePage.view === 'admin' && <AdminPortalView />}
           </Suspense>
         )}
+
+        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+          <div id="container-6bbadd6c6b839a3db8371898b37d9885" />
+        </div>
       </main>
 
       <Footer />
